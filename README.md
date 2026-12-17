@@ -2,135 +2,266 @@
 
 ## 1. Project Overview
 
-This project focuses on detecting potential account takeover attempts using machine learning techniques. It uses login history data to identify suspicious login activities and compare different sampling methods and classification models.
+Risk-Based Authentication (RBA) is a machine learning-based approach for identifying potentially suspicious login attempts and detecting account takeover (ATO) activities.
 
-The project also includes exploratory data analysis, model evaluation, statistical analysis, Pareto optimization, and an interactive Streamlit dashboard to visualize and compare the results.
+This project analyzes login history data from a synthetic Norwegian Single Sign-On (SSO) dataset to investigate patterns associated with account takeover attempts.
 
-## 2. Objectives
+The project explores data preprocessing, exploratory data analysis, different sampling techniques, machine learning classification models, statistical analysis, and model evaluation. It also includes a Streamlit dashboard for interactively exploring the generated results.
 
-- Analyze login data and identify patterns associated with account takeover.
-- Perform data cleaning and exploratory data analysis.
-- Compare different sampling methods for handling imbalanced data.
-- Train and evaluate multiple machine learning models.
-- Evaluate models using Precision, Recall, F1 Score, Average Precision (PR-AUC), and Brier Score where supported.
-- Analyze feature importance and statistical significance.
-- Apply Pareto optimization to compare competing model objectives.
-- Present the findings through an interactive dashboard.
+## 2. Project Objectives
 
-## 3. Dataset
+- Analyze login activity and identify patterns associated with account takeover attempts.
+- Perform data cleaning, preprocessing, and exploratory data analysis.
+- Investigate class imbalance in the authentication dataset.
+- Compare different sampling techniques.
+- Train and evaluate multiple machine learning classification models.
+- Evaluate models using Precision, Recall, F1-score, Average Precision (PR-AUC), and Brier Score.
+- Analyze feature importance and statistical test results.
+- Apply Pareto analysis to compare model performance.
+- Develop an interactive Streamlit dashboard to present the results.
 
-The project uses a synthetic Norwegian Single Sign-On (SSO) login dataset containing login attempts from multiple users.
+## 3. Dataset Description
 
-The working dataset used for model experiments contains 4,787 records and 17 columns, representing selected account takeover and normal-user login histories.
+The project uses a synthetic Norwegian SSO login dataset containing authentication-related information.
 
-The common evaluation test set contains 39,470 records, including 29 account takeover records. This demonstrates the challenge of detecting rare events in highly imbalanced data.
+The working dataset includes selected login histories from takeover and normal-user accounts.
+
+**Dataset details used in the project:**
+- Working dataset: 4,787 records with 17 columns.
+- The working data contains selected takeover and normal-user login histories.
+- A common evaluation test set contains 39,470 records, including 29 account takeover records.
+- The dataset has a highly imbalanced target variable, making account takeover detection a challenging classification problem.
+
+The original dataset archive and certain large intermediate CSV files are excluded from this GitHub repository because of their file sizes.
 
 ## 4. Technologies Used
 
-- Python
-- Pandas and NumPy
-- Scikit-learn
-- Matplotlib and Seaborn
-- Plotly
-- Streamlit
-- Joblib
-- Visual Studio Code
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Data Processing | Pandas, NumPy |
+| Machine Learning | Scikit-learn |
+| Data Visualization | Matplotlib, Seaborn, Plotly |
+| Dashboard | Streamlit |
+| Model Storage | Joblib |
+| Development Environment | Visual Studio Code |
 
 ## 5. Project Structure
 
 ```text
 RBA_FDS_Project/
-├── src/                         # Project Python scripts
-├── data/                        # Dataset files
+│
+├── data/
+│   ├── original/
+│   ├── processed/
+│   │   └── model_data/
+│   └── samples/
+│
 ├── results/
-│   ├── tables/                  # Evaluation and analysis CSV files
-│   ├── figures/                 # Generated plots and visualizations
-│   └── model_metrics/           # Saved models and model outputs
-├── dashboard.py                 # Interactive Streamlit dashboard
+│   ├── figures/
+│   ├── model_metrics/
+│   └── tables/
+│
+├── src/
+│   ├── audit_attack_ip.py
+│   ├── audit_features.py
+│   ├── audit_takeovers.py
+│   ├── brier_score_analysis.py
+│   ├── check_data_quality.py
+│   ├── cluster_bootstrap.py
+│   ├── create_common_split.py
+│   ├── descriptive_statistics.py
+│   ├── eda_analysis.py
+│   ├── feature_importance.py
+│   ├── paired_classifier_tests.py
+│   ├── pareto_analysis.py
+│   ├── permutation_importance.py
+│   ├── prepare_model_data.py
+│   ├── prepare_training_datasets.py
+│   ├── preprocess_data.py
+│   ├── random_undersampling.py
+│   ├── statistical_analysis.py
+│   ├── stratified_random_sampling.py
+│   ├── train_and_evaluate_models.py
+│   ├── user_level_sampling.py
+│   └── ...
+│
+├── check_numeric_features.py
+├── check_rtt.py
+├── dashboard.py
 ├── validate_dashboard_outputs.py
-└── README.md                    # Project documentation
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
-
-The exact contents of the folders may vary depending on the files included in the final submission.
 
 ## 6. Methodology
 
-1. Load and validate the existing dataset.
-2. Perform data preprocessing and exploratory data analysis.
-3. Prepare training data using different sampling methods.
-4. Train and compare machine learning classification models.
-5. Evaluate model performance using appropriate metrics.
-6. Analyze feature importance and model differences.
-7. Estimate uncertainty using user-cluster bootstrap confidence intervals.
-8. Compare models using Pareto optimization.
-9. Visualize the saved results using the Streamlit dashboard.
-10. Validate the generated output files.
+The project follows these major steps:
 
-## 7. Model Evaluation
+1. **Data Loading and Inspection:** Load the login dataset and inspect its structure, data types, and quality.
 
-The project uses the following evaluation measures:
+2. **Data Preprocessing:** Handle missing values, prepare features, and create datasets for model development.
 
-- **Average Precision (PR-AUC):** Evaluates precision-recall performance, particularly useful for imbalanced classification.
-- **Precision:** Measures how many predicted takeover attempts are actually takeovers.
-- **Recall:** Measures how many actual takeover attempts are detected.
-- **F1 Score:** Balances precision and recall.
-- **Brier Score:** Evaluates the accuracy of predicted probabilities for models that support probability estimation.
-- **Confusion Matrix:** Summarizes true positives, true negatives, false positives, and false negatives.
+3. **Exploratory Data Analysis:** Examine class distribution, login activity, device information, missing values, and other relevant patterns.
 
-## 8. Interactive Dashboard
+4. **Sampling Techniques:** Explore different approaches, including:
+   - Random Undersampling
+   - Stratified Random Sampling
+   - User-Level Sampling
+   - Current User History Sampling
 
-The Streamlit dashboard presents the saved project outputs, including dataset summaries, exploratory analysis, sampling comparisons, model performance, takeover detection, Pareto optimization, feature importance, statistical analysis, figures, and output validation.
+5. **Model Training:** Train and compare multiple classification algorithms:
+   - Logistic Regression
+   - Decision Tree
+   - Random Forest
+   - Linear SVM
+   - Gradient Boosting
 
-The dashboard reads the existing results and does not retrain the models when opened.
+6. **Model Evaluation:** Evaluate the models using multiple classification and probability-based metrics.
 
-## 9. How to Run the Dashboard
+7. **Statistical Analysis:** Perform statistical comparisons, feature importance analysis, and user-cluster bootstrap analysis.
 
-### Prerequisites
+8. **Pareto Analysis:** Compare model performance across evaluation criteria.
 
-Install Python and the packages required by the project.
+9. **Dashboard Development:** Present the saved project results through an interactive Streamlit dashboard.
 
-From the project root directory, install the dependencies listed in `requirements.txt` if that file is included:
+## 7. Model Evaluation Metrics
+
+The project uses multiple evaluation metrics because accuracy alone may not adequately represent performance on a highly imbalanced dataset.
+
+| Metric | Purpose |
+|---|---|
+| Precision | Measures how many predicted takeover attempts are actually positive. |
+| Recall | Measures how many actual takeover attempts are detected. |
+| F1-score | Provides a balance between precision and recall. |
+| Average Precision (PR-AUC) | Evaluates performance across the precision-recall curve. |
+| Brier Score | Measures the accuracy of predicted probabilities. |
+| Confusion Matrix | Shows correct and incorrect classification results. |
+
+## 8. Results and Analysis
+
+The project generates visualizations and analytical outputs to support model comparison and interpretation.
+
+**Figures include:**
+- Original class imbalance
+- Sampling method comparison
+- Missing-value analysis
+- Device and browser distributions
+- Model precision, recall, F1-score, and Average Precision
+- Confusion matrix
+- Login activity by hour and weekday
+- Feature importance
+- Permutation importance
+- Correlation analysis
+- Pareto analysis
+- Statistical analysis visualizations
+
+**Saved outputs include:**
+- Model comparison reports
+- Confusion matrices
+- Feature importance tables
+- Statistical test results
+- Sampling validation reports
+- Model metrics and serialized model files
+
+These outputs are stored in the `results/` directory.
+
+## 9. Interactive Streamlit Dashboard
+
+The project includes an interactive dashboard developed using Streamlit.
+
+The dashboard allows users to explore the generated analysis and model evaluation results through visualizations and summary information.
+
+The dashboard reads previously generated project outputs. It does not retrain the machine learning models when launched.
+
+## 10. Installation and Execution
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Jaya-1008/Risk-Based-Authentication-ML.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd Risk-Based-Authentication-ML
+```
+
+### Step 3: Create a Virtual Environment (Optional)
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### Step 4: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-If `requirements.txt` is not included, install the required packages listed in the project scripts and environment.
-
-### Start the dashboard
+### Step 5: Run the Dashboard
 
 ```bash
 python -m streamlit run dashboard.py
 ```
 
-Streamlit will display a local URL, usually:
+The dashboard will open in your browser, usually at:
 
 ```text
 http://localhost:8501
 ```
 
-Open the URL in a browser to explore the dashboard.
+**Note:** The original dataset archive and certain large intermediate datasets are not included in this repository. The dashboard requires the relevant saved output files to be available in their expected project directories.
 
-## 10. Output Validation
+## 11. Output Validation
 
-Run the validation script from the project root:
+A separate validation script is included to check whether the dashboard's required output files are available.
+
+Run:
 
 ```bash
 python validate_dashboard_outputs.py
 ```
 
-This checks the availability and consistency of important result tables, evaluation metrics, saved figures, and model files.
-
-## 11. Limitations
+## 12. Limitations
 
 - Account takeover attempts are rare compared with normal login activity.
-- The evaluation test set contains only a small number of positive takeover records, which can lead to uncertainty in performance estimates.
-- A model with high recall may also produce many false positives.
-- Results from synthetic login data may not fully represent real-world authentication environments.
-- Statistical comparisons must be interpreted carefully because multiple login records can belong to the same user.
+- The common evaluation test set contains a limited number of positive takeover records.
+- Model performance can be affected by class imbalance.
+- High recall may also result in more false-positive predictions.
+- The project uses synthetic login data, so results may not fully represent real-world authentication environments.
+- User-level grouping is considered during analysis to account for multiple login records belonging to the same user.
 
-## 12. Conclusion
+## 13. Conclusion
 
-This project demonstrates a machine learning workflow for risk-based authentication using login history data. It compares sampling methods and classification models, evaluates takeover detection performance, investigates model trade-offs, and presents the findings through an interactive dashboard.
+This project demonstrates a machine learning workflow for investigating account takeover detection using login history data.
 
-The project highlights the importance of evaluating rare-event classifiers using multiple metrics rather than relying only on accuracy.
+It combines data preprocessing, exploratory analysis, sampling techniques, classification models, statistical evaluation, and interactive visualization.
+
+By comparing multiple models and evaluation metrics, the project explores the challenges of detecting rare account takeover events in an imbalanced authentication dataset.
+
+## 14. Future Enhancements
+
+- Evaluate the approach using additional real-world authentication datasets.
+- Explore advanced anomaly detection techniques.
+- Improve model performance on rare takeover events.
+- Add more interactive dashboard features.
+- Investigate deployment possibilities for real-time risk assessment.
+
+## 15. Contributors
+
+This project was developed as part of the Foundations of Data Science coursework at Amrita Vishwa Vidyapeetham, Bengaluru.
+
+---
+
+**Course:** Foundations of Data Science  
+**Institution:** Amrita Vishwa Vidyapeetham, Bengaluru  
+**Project:** Risk-Based Authentication Using Machine Learning

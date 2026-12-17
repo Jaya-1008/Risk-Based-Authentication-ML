@@ -1,0 +1,15 @@
+{
+    "sampling_method": "Stratified Random Sampling",
+    "source": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\original\\archive.zip",
+    "random_state": 42,
+    "requested_sample_size": 200000,
+    "original_rows": 31269264,
+    "original_normal_records": 31269123,
+    "original_takeover_records": 141,
+    "sampled_rows": 200000,
+    "sampled_normal_records": 199859,
+    "sampled_takeover_records": 141,
+    "sampled_takeover_percentage": 0.0705,
+    "distinct_users": 104661,
+    "output_file": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\samples\\stratified_random_sample.csv"
+}

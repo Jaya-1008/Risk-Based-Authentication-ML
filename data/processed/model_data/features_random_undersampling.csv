@@ -1,0 +1,27 @@
+Feature
+numeric__Round-Trip Time [ms]
+numeric__Login Hour
+numeric__Login Day of Week
+numeric__Login Month
+numeric__Is Weekend
+numeric__RTT Missing
+categorical__Country_BR
+categorical__Country_NO
+categorical__Country_RO
+categorical__Country_RU
+categorical__Country_US
+categorical__Country_infrequent_sklearn
+categorical__Browser Name and Version_Chrome 79.0.3945.192.218
+categorical__Browser Name and Version_ZipppBot 0.11
+categorical__Browser Name and Version_infrequent_sklearn
+categorical__OS Name and Version_Android 4.1
+categorical__OS Name and Version_Android 5.5.1
+categorical__OS Name and Version_Mac OS X 10.14.6
+categorical__OS Name and Version_Other 
+categorical__OS Name and Version_iOS 11.2.6
+categorical__OS Name and Version_iOS 13.4
+categorical__OS Name and Version_infrequent_sklearn
+categorical__Device Type_bot
+categorical__Device Type_desktop
+categorical__Device Type_mobile
+categorical__Device Type_infrequent_sklearn

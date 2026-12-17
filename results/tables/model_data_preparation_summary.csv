@@ -1,0 +1,5 @@
+Sampling Method,Training Rows,Training Features,Test Rows,Test Features,Normal Training Records,Takeover Training Records,Normal Test Records,Takeover Test Records,Test User Overlap,Training Matrix Nonzero Values,Test Matrix Nonzero Values
+current_user_history,3407,122,39470,122,3295,112,39441,29,0,34070,390293
+random_undersampling,253,26,39470,26,141,112,39441,29,0,2530,376286
+stratified_random,199719,684,39470,684,199607,112,39441,29,0,1997190,394605
+user_level,43777,370,39470,370,43665,112,39441,29,0,437770,394251

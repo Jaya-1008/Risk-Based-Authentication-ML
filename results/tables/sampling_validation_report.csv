@@ -1,0 +1,5 @@
+Sampling Method,File,Status,Rows,Columns,Distinct Users,Normal Records,Takeover Records,Takeover Percentage,Missing Target Values,Invalid Target Values,Missing User IDs,Exact Duplicate Rows,Duplicate Login Keys,User Group Check,Validation Notes
+Current User-History Sampling,current_user_history_sample.csv,PASS,3812,17,276,3671,141,3.698846,0,0,0,0,0,PASS,PASS; PASS; PASS; PASS
+Random Undersampling,random_undersampling_sample.csv,PASS,282,16,204,141,141,50.0,0,0,0,0,0,Not applicable,PASS; PASS; PASS; PASS
+Stratified Sampling with Minority Preservation,stratified_random_sample.csv,PASS,200000,16,104661,199859,141,0.0705,0,0,0,0,0,Not applicable,PASS; PASS; PASS; PASS
+User-Level Sampling,user_level_sample.csv,PASS,44185,17,10138,44044,141,0.319113,0,0,0,0,0,PASS,PASS; PASS; PASS; PASS

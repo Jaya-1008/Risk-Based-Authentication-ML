@@ -1,0 +1,50 @@
+[
+    {
+        "Sampling Method": "Current User-History Sampling",
+        "Status": "PASS",
+        "Input Rows": 3812,
+        "Training Rows": 3407,
+        "Distinct Users": 248,
+        "Normal Records": 3295,
+        "Takeover Records": 112,
+        "Takeover Percentage": 3.28735,
+        "Test User Overlap": 0,
+        "Output File": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\processed\\train_current_user_history.csv"
+    },
+    {
+        "Sampling Method": "Random Undersampling",
+        "Status": "PASS",
+        "Input Rows": 282,
+        "Training Rows": 253,
+        "Distinct Users": 176,
+        "Normal Records": 141,
+        "Takeover Records": 112,
+        "Takeover Percentage": 44.268775,
+        "Test User Overlap": 0,
+        "Output File": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\processed\\train_random_undersampling.csv"
+    },
+    {
+        "Sampling Method": "Stratified Sampling with Minority Preservation",
+        "Status": "PASS",
+        "Input Rows": 200000,
+        "Training Rows": 199719,
+        "Distinct Users": 104402,
+        "Normal Records": 199607,
+        "Takeover Records": 112,
+        "Takeover Percentage": 0.056079,
+        "Test User Overlap": 0,
+        "Output File": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\processed\\train_stratified_random.csv"
+    },
+    {
+        "Sampling Method": "User-Level Sampling",
+        "Status": "PASS",
+        "Input Rows": 44185,
+        "Training Rows": 43777,
+        "Distinct Users": 10109,
+        "Normal Records": 43665,
+        "Takeover Records": 112,
+        "Takeover Percentage": 0.255842,
+        "Test User Overlap": 0,
+        "Output File": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\processed\\train_user_level.csv"
+    }
+]

@@ -1,0 +1,90 @@
+{
+    "total_dataset_rows_scanned": 31269264,
+    "takeover_record_count": 141,
+    "distinct_user_count_among_takeovers": 138,
+    "duplicate_full_rows_among_takeovers": 0,
+    "missing_values_in_takeover_records": {
+        "index": 0,
+        "Login Timestamp": 0,
+        "User ID": 0,
+        "Round-Trip Time [ms]": 140,
+        "IP Address": 0,
+        "Country": 0,
+        "Region": 1,
+        "City": 0,
+        "ASN": 0,
+        "User Agent String": 0,
+        "Browser Name and Version": 0,
+        "OS Name and Version": 0,
+        "Device Type": 0,
+        "Login Successful": 0,
+        "Is Attack IP": 0,
+        "Is Account Takeover": 0
+    },
+    "earliest_takeover_timestamp": "2020-02-04 13:45:50.280000",
+    "latest_takeover_timestamp": "2020-11-23 23:04:43.278000",
+    "login_successful_counts": {
+        "True": 140,
+        "False": 1
+    },
+    "attack_ip_counts": {
+        "False": 64,
+        "True": 77
+    },
+    "device_type_counts": {
+        "desktop": 120,
+        "mobile": 20,
+        "tablet": 1
+    },
+    "country_counts_top_15": {
+        "RO": 79,
+        "NO": 10,
+        "BR": 9,
+        "ID": 9,
+        "CA": 9,
+        "IT": 7,
+        "DK": 5,
+        "CL": 3,
+        "LV": 3,
+        "CZ": 2,
+        "SK": 1,
+        "NL": 1,
+        "MZ": 1,
+        "AR": 1,
+        "RE": 1
+    },
+    "browser_counts_top_15": {
+        "Chrome 79.0.3945.192.218": 89,
+        "Chrome 79.0.3945.192.205": 9,
+        "Chrome Mobile 81.0.4044.1950": 6,
+        "Chrome Mobile 81.0.4044.1934": 3,
+        "Chrome 69.0.3497.17.20": 3,
+        "Chrome 79.0.3945.192.198": 2,
+        "Chrome 69.0.3497.17.21": 2,
+        "Chrome 71.0.3578.40.50": 1,
+        "Android 2.3.6": 1,
+        "Chrome 79.0.3945.192.203": 1,
+        "Chrome 90.0.4411": 1,
+        "Firefox 20.0.0.1673": 1,
+        "Chrome 79.0.3945.192.207": 1,
+        "Chrome Mobile 81.0.4044.2072": 1,
+        "Chrome 79.0.3945.192.202": 1
+    },
+    "operating_system_counts_top_15": {
+        "Mac OS X 10.14.6": 110,
+        "Android 5.5.1": 6,
+        "iOS 11.2.6": 6,
+        "Chrome OS 5978.98.0": 2,
+        "Android 2.2": 2,
+        "iOS 13.4": 2,
+        "Chrome OS 12499.66.0": 2,
+        "iOS 8.2": 1,
+        "Chromecast 1.52.251747": 1,
+        "Chrome OS 12607.82.0": 1,
+        "Chromecast 1.54.250118": 1,
+        "Android 9.7": 1,
+        "Mac OS X 10.12.3": 1,
+        "Android 4.1": 1,
+        "Chromecast 1.49.230269": 1
+    }
+}

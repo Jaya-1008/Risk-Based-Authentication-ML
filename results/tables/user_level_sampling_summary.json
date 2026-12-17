@@ -1,0 +1,17 @@
+{
+    "sampling_method": "User-level sampling: all takeover-associated users plus randomly selected normal-only users",
+    "original_records_scanned": 31269264,
+    "original_distinct_users": 4304857,
+    "original_takeover_associated_users": 138,
+    "selected_takeover_associated_users": 138,
+    "selected_normal_only_users": 10000,
+    "total_selected_users": 10138,
+    "sample_records": 44185,
+    "sample_normal_records": 44044,
+    "sample_takeover_records": 141,
+    "sample_takeover_percentage": 0.319113,
+    "actual_distinct_users_in_sample": 10138,
+    "random_state": 42,
+    "chunk_size": 200000,
+    "output_file": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\samples\\user_level_sample.csv"
+}

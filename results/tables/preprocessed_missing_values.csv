@@ -1,0 +1,18 @@
+Column,Missing Count,Missing Percentage
+User ID,0,0.0
+Round-Trip Time [ms],0,0.0
+IP Address,0,0.0
+Country,0,0.0
+Region,0,0.0
+City,0,0.0
+ASN,0,0.0
+Browser Name and Version,0,0.0
+OS Name and Version,0,0.0
+Device Type,0,0.0
+Is Attack IP,0,0.0
+Is Account Takeover,0,0.0
+Login Hour,0,0.0
+Login Day of Week,0,0.0
+Login Month,0,0.0
+Is Weekend,0,0.0
+RTT Missing,0,0.0

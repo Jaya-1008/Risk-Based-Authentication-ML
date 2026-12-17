@@ -1,0 +1,5 @@
+Sampling Method,Status,Input Rows,Training Rows,Distinct Users,Normal Records,Takeover Records,Takeover Percentage,Test User Overlap,Output File
+Current User-History Sampling,PASS,3812,3407,248,3295,112,3.28735,0,C:\Users\jayas\OneDrive\Semester-5\FDS\RBA_FDS_Project\data\processed\train_current_user_history.csv
+Random Undersampling,PASS,282,253,176,141,112,44.268775,0,C:\Users\jayas\OneDrive\Semester-5\FDS\RBA_FDS_Project\data\processed\train_random_undersampling.csv
+Stratified Sampling with Minority Preservation,PASS,200000,199719,104402,199607,112,0.056079,0,C:\Users\jayas\OneDrive\Semester-5\FDS\RBA_FDS_Project\data\processed\train_stratified_random.csv
+User-Level Sampling,PASS,44185,43777,10109,43665,112,0.255842,0,C:\Users\jayas\OneDrive\Semester-5\FDS\RBA_FDS_Project\data\processed\train_user_level.csv

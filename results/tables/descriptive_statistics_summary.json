@@ -1,0 +1,57 @@
+[
+    {
+        "Dataset": "Original Dataset",
+        "Rows": 31269264,
+        "Columns": 16,
+        "Distinct Users": 4304857,
+        "Normal Logins": 31269123,
+        "Takeover Logins": 141,
+        "Unknown Target Records": 0,
+        "Takeover Percentage": 0.00045092203001644043,
+        "Normal Percentage": 99.99954907796999
+    },
+    {
+        "Dataset": "Current User-History Sampling",
+        "Rows": 3812,
+        "Columns": 17,
+        "Distinct Users": 276,
+        "Normal Logins": 3671,
+        "Takeover Logins": 141,
+        "Unknown Target Records": 0,
+        "Takeover Percentage": 3.698845750262329,
+        "Normal Percentage": 96.30115424973768
+    },
+    {
+        "Dataset": "Random Undersampling",
+        "Rows": 282,
+        "Columns": 16,
+        "Distinct Users": 204,
+        "Normal Logins": 141,
+        "Takeover Logins": 141,
+        "Unknown Target Records": 0,
+        "Takeover Percentage": 50.0,
+        "Normal Percentage": 50.0
+    },
+    {
+        "Dataset": "Stratified + Minority Preservation",
+        "Rows": 200000,
+        "Columns": 16,
+        "Distinct Users": 104661,
+        "Normal Logins": 199859,
+        "Takeover Logins": 141,
+        "Unknown Target Records": 0,
+        "Takeover Percentage": 0.07050000000000001,
+        "Normal Percentage": 99.9295
+    },
+    {
+        "Dataset": "User-Level Sampling",
+        "Rows": 44185,
+        "Columns": 17,
+        "Distinct Users": 10138,
+        "Normal Logins": 44044,
+        "Takeover Logins": 141,
+        "Unknown Target Records": 0,
+        "Takeover Percentage": 0.31911282109313116,
+        "Normal Percentage": 99.68088717890687
+    }
+]

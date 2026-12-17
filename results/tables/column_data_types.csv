@@ -1,0 +1,18 @@
+Column,Data_Type
+index,int64
+Login Timestamp,str
+User ID,int64
+Round-Trip Time [ms],float64
+IP Address,str
+Country,str
+Region,str
+City,str
+ASN,int64
+User Agent String,str
+Browser Name and Version,str
+OS Name and Version,str
+Device Type,str
+Login Successful,bool
+Is Attack IP,bool
+Is Account Takeover,bool
+User Group,str

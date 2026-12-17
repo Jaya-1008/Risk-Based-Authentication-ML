@@ -1,0 +1,11 @@
+{
+    "original_rows": 3812,
+    "invalid_timestamps": 0,
+    "missing_values_after_preprocessing": {},
+    "target_distribution": {
+        "0": 3671,
+        "1": 141
+    },
+    "final_rows": 3812,
+    "final_columns": 17
+}

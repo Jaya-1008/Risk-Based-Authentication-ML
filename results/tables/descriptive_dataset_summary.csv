@@ -1,0 +1,6 @@
+Dataset,Rows,Columns,Distinct Users,Normal Logins,Takeover Logins,Unknown Target Records,Takeover Percentage,Normal Percentage
+Original Dataset,31269264,16,4304857,31269123,141,0,0.00045092203001644043,99.99954907796999
+Current User-History Sampling,3812,17,276,3671,141,0,3.698845750262329,96.30115424973768
+Random Undersampling,282,16,204,141,141,0,50.0,50.0
+Stratified + Minority Preservation,200000,16,104661,199859,141,0,0.07050000000000001,99.9295
+User-Level Sampling,44185,17,10138,44044,141,0,0.31911282109313116,99.68088717890687

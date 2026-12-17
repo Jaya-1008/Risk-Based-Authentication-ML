@@ -1,0 +1,15 @@
+{
+    "sampling_method": "Random Undersampling",
+    "source": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\original\\archive.zip",
+    "random_state": 42,
+    "chunk_size": 200000,
+    "original_rows": 31269264,
+    "original_normal_records": 31269123,
+    "original_takeover_records": 141,
+    "sampled_rows": 282,
+    "sampled_normal_records": 141,
+    "sampled_takeover_records": 141,
+    "sampled_takeover_percentage": 50.0,
+    "distinct_users": 204,
+    "output_file": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\samples\\random_undersampling_sample.csv"
+}

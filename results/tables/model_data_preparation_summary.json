@@ -1,0 +1,58 @@
+[
+    {
+        "Sampling Method": "current_user_history",
+        "Training Rows": 3407,
+        "Training Features": 122,
+        "Test Rows": 39470,
+        "Test Features": 122,
+        "Normal Training Records": 3295,
+        "Takeover Training Records": 112,
+        "Normal Test Records": 39441,
+        "Takeover Test Records": 29,
+        "Test User Overlap": 0,
+        "Training Matrix Nonzero Values": 34070,
+        "Test Matrix Nonzero Values": 390293
+    },
+    {
+        "Sampling Method": "random_undersampling",
+        "Training Rows": 253,
+        "Training Features": 26,
+        "Test Rows": 39470,
+        "Test Features": 26,
+        "Normal Training Records": 141,
+        "Takeover Training Records": 112,
+        "Normal Test Records": 39441,
+        "Takeover Test Records": 29,
+        "Test User Overlap": 0,
+        "Training Matrix Nonzero Values": 2530,
+        "Test Matrix Nonzero Values": 376286
+    },
+    {
+        "Sampling Method": "stratified_random",
+        "Training Rows": 199719,
+        "Training Features": 684,
+        "Test Rows": 39470,
+        "Test Features": 684,
+        "Normal Training Records": 199607,
+        "Takeover Training Records": 112,
+        "Normal Test Records": 39441,
+        "Takeover Test Records": 29,
+        "Test User Overlap": 0,
+        "Training Matrix Nonzero Values": 1997190,
+        "Test Matrix Nonzero Values": 394605
+    },
+    {
+        "Sampling Method": "user_level",
+        "Training Rows": 43777,
+        "Training Features": 370,
+        "Test Rows": 39470,
+        "Test Features": 370,
+        "Normal Training Records": 43665,
+        "Takeover Training Records": 112,
+        "Normal Test Records": 39441,
+        "Takeover Test Records": 29,
+        "Test User Overlap": 0,
+        "Training Matrix Nonzero Values": 437770,
+        "Test Matrix Nonzero Values": 394251
+    }
+]

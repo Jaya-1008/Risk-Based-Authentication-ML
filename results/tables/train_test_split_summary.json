@@ -1,0 +1,17 @@
+{
+    "train": {
+        "rows": 3403,
+        "distinct_users": 220,
+        "normal_records": 3289,
+        "takeover_records": 114,
+        "takeover_percentage": 3.35
+    },
+    "test": {
+        "rows": 409,
+        "distinct_users": 56,
+        "normal_records": 382,
+        "takeover_records": 27,
+        "takeover_percentage": 6.601
+    },
+    "users_in_both_splits": 0
+}

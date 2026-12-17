@@ -1,0 +1,83 @@
+Dataset,Column,Missing Count,Total Rows,Missing Percentage
+Original Dataset,ASN,0,31269264,0.0
+Original Dataset,Browser Name and Version,0,31269264,0.0
+Original Dataset,City,8590,31269264,0.02747106551660442
+Original Dataset,Country,0,31269264,0.0
+Original Dataset,Device Type,1526,31269264,0.0048801916156389225
+Original Dataset,IP Address,0,31269264,0.0
+Original Dataset,Is Account Takeover,0,31269264,0.0
+Original Dataset,Is Attack IP,0,31269264,0.0
+Original Dataset,Login Successful,0,31269264,0.0
+Original Dataset,Login Timestamp,0,31269264,0.0
+Original Dataset,OS Name and Version,0,31269264,0.0
+Original Dataset,Region,47409,31269264,0.15161533702871932
+Original Dataset,Round-Trip Time [ms],29993329,31269264,95.9195234016381
+Original Dataset,User Agent String,0,31269264,0.0
+Original Dataset,User ID,0,31269264,0.0
+Original Dataset,index,0,31269264,0.0
+Current User-History Sampling,ASN,0,3812,0.0
+Current User-History Sampling,Browser Name and Version,0,3812,0.0
+Current User-History Sampling,City,1,3812,0.026232948583420776
+Current User-History Sampling,Country,0,3812,0.0
+Current User-History Sampling,Device Type,0,3812,0.0
+Current User-History Sampling,IP Address,0,3812,0.0
+Current User-History Sampling,Is Account Takeover,0,3812,0.0
+Current User-History Sampling,Is Attack IP,0,3812,0.0
+Current User-History Sampling,Login Successful,0,3812,0.0
+Current User-History Sampling,Login Timestamp,0,3812,0.0
+Current User-History Sampling,OS Name and Version,0,3812,0.0
+Current User-History Sampling,Region,3,3812,0.07869884575026233
+Current User-History Sampling,Round-Trip Time [ms],3683,3812,96.61594963273872
+Current User-History Sampling,User Agent String,0,3812,0.0
+Current User-History Sampling,User Group,0,3812,0.0
+Current User-History Sampling,User ID,0,3812,0.0
+Current User-History Sampling,index,0,3812,0.0
+Random Undersampling,ASN,0,282,0.0
+Random Undersampling,Browser Name and Version,0,282,0.0
+Random Undersampling,City,0,282,0.0
+Random Undersampling,Country,0,282,0.0
+Random Undersampling,Device Type,0,282,0.0
+Random Undersampling,IP Address,0,282,0.0
+Random Undersampling,Is Account Takeover,0,282,0.0
+Random Undersampling,Is Attack IP,0,282,0.0
+Random Undersampling,Login Successful,0,282,0.0
+Random Undersampling,Login Timestamp,0,282,0.0
+Random Undersampling,OS Name and Version,0,282,0.0
+Random Undersampling,Region,1,282,0.3546099290780142
+Random Undersampling,Round-Trip Time [ms],276,282,97.87234042553192
+Random Undersampling,User Agent String,0,282,0.0
+Random Undersampling,User ID,0,282,0.0
+Random Undersampling,index,0,282,0.0
+Stratified + Minority Preservation,ASN,0,200000,0.0
+Stratified + Minority Preservation,Browser Name and Version,0,200000,0.0
+Stratified + Minority Preservation,City,49,200000,0.0245
+Stratified + Minority Preservation,Country,0,200000,0.0
+Stratified + Minority Preservation,Device Type,8,200000,0.004
+Stratified + Minority Preservation,IP Address,0,200000,0.0
+Stratified + Minority Preservation,Is Account Takeover,0,200000,0.0
+Stratified + Minority Preservation,Is Attack IP,0,200000,0.0
+Stratified + Minority Preservation,Login Successful,0,200000,0.0
+Stratified + Minority Preservation,Login Timestamp,0,200000,0.0
+Stratified + Minority Preservation,OS Name and Version,0,200000,0.0
+Stratified + Minority Preservation,Region,275,200000,0.13749999999999998
+Stratified + Minority Preservation,Round-Trip Time [ms],191759,200000,95.8795
+Stratified + Minority Preservation,User Agent String,0,200000,0.0
+Stratified + Minority Preservation,User ID,0,200000,0.0
+Stratified + Minority Preservation,index,0,200000,0.0
+User-Level Sampling,ASN,0,44185,0.0
+User-Level Sampling,Browser Name and Version,0,44185,0.0
+User-Level Sampling,City,3,44185,0.006789634491343215
+User-Level Sampling,Country,0,44185,0.0
+User-Level Sampling,Device Type,0,44185,0.0
+User-Level Sampling,IP Address,0,44185,0.0
+User-Level Sampling,Is Account Takeover,0,44185,0.0
+User-Level Sampling,Is Attack IP,0,44185,0.0
+User-Level Sampling,Login Successful,0,44185,0.0
+User-Level Sampling,Login Timestamp,0,44185,0.0
+User-Level Sampling,OS Name and Version,0,44185,0.0
+User-Level Sampling,Region,13,44185,0.029421749462487268
+User-Level Sampling,Round-Trip Time [ms],41700,44185,94.3759194296707
+User-Level Sampling,User Agent String,0,44185,0.0
+User-Level Sampling,User Group,0,44185,0.0
+User-Level Sampling,User ID,0,44185,0.0
+User-Level Sampling,index,0,44185,0.0

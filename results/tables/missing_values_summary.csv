@@ -1,0 +1,18 @@
+Column,Missing_Count,Missing_Percentage
+Round-Trip Time [ms],3683,96.62
+Region,3,0.08
+City,1,0.03
+index,0,0.0
+Login Timestamp,0,0.0
+IP Address,0,0.0
+User ID,0,0.0
+Country,0,0.0
+ASN,0,0.0
+User Agent String,0,0.0
+Browser Name and Version,0,0.0
+OS Name and Version,0,0.0
+Device Type,0,0.0
+Login Successful,0,0.0
+Is Attack IP,0,0.0
+Is Account Takeover,0,0.0
+User Group,0,0.0

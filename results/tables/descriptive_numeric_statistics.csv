@@ -1,0 +1,6 @@
+Dataset,Feature,Count,Mean,Standard Deviation,Minimum,25th Percentile (Approx.),Median (Approx.),75th Percentile (Approx.),Maximum
+Original Dataset,Round-Trip Time [ms],1275935,663.933221519905,1116.12498711317,8.0,472.0,539.0,678.0,223457.0
+Current User-History Sampling,Round-Trip Time [ms],129,739.9612403100775,810.3970354627623,22.0,474.0,539.0,689.0,6932.0
+Random Undersampling,Round-Trip Time [ms],6,457.5,201.45367540289092,30.0,483.75,504.0,543.75,673.0
+Stratified + Minority Preservation,Round-Trip Time [ms],8241,676.9311976701856,1446.840054793873,10.0,469.0,538.0,671.0,100410.0
+User-Level Sampling,Round-Trip Time [ms],2485,636.5360160965795,602.0399306350854,12.0,469.0,531.0,668.0,12551.0

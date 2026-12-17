@@ -1,0 +1,685 @@
+Feature
+numeric__Round-Trip Time [ms]
+numeric__Login Hour
+numeric__Login Day of Week
+numeric__Login Month
+numeric__Is Weekend
+numeric__RTT Missing
+categorical__Country_AE
+categorical__Country_AF
+categorical__Country_AL
+categorical__Country_AM
+categorical__Country_AO
+categorical__Country_AR
+categorical__Country_AT
+categorical__Country_AU
+categorical__Country_AZ
+categorical__Country_BA
+categorical__Country_BD
+categorical__Country_BE
+categorical__Country_BG
+categorical__Country_BO
+categorical__Country_BR
+categorical__Country_CA
+categorical__Country_CD
+categorical__Country_CH
+categorical__Country_CL
+categorical__Country_CN
+categorical__Country_CO
+categorical__Country_CR
+categorical__Country_CY
+categorical__Country_CZ
+categorical__Country_DE
+categorical__Country_DK
+categorical__Country_DO
+categorical__Country_EC
+categorical__Country_EE
+categorical__Country_ES
+categorical__Country_FI
+categorical__Country_FR
+categorical__Country_GB
+categorical__Country_GE
+categorical__Country_GH
+categorical__Country_GR
+categorical__Country_GT
+categorical__Country_HK
+categorical__Country_HN
+categorical__Country_HR
+categorical__Country_HU
+categorical__Country_ID
+categorical__Country_IE
+categorical__Country_IL
+categorical__Country_IN
+categorical__Country_IQ
+categorical__Country_IR
+categorical__Country_IS
+categorical__Country_IT
+categorical__Country_JP
+categorical__Country_KE
+categorical__Country_KG
+categorical__Country_KH
+categorical__Country_KR
+categorical__Country_KW
+categorical__Country_KZ
+categorical__Country_LA
+categorical__Country_LB
+categorical__Country_LK
+categorical__Country_LT
+categorical__Country_LU
+categorical__Country_LV
+categorical__Country_MD
+categorical__Country_MM
+categorical__Country_MN
+categorical__Country_MT
+categorical__Country_MU
+categorical__Country_MW
+categorical__Country_MX
+categorical__Country_MY
+categorical__Country_MZ
+categorical__Country_NG
+categorical__Country_NL
+categorical__Country_NO
+categorical__Country_NP
+categorical__Country_NZ
+categorical__Country_PA
+categorical__Country_PE
+categorical__Country_PG
+categorical__Country_PH
+categorical__Country_PK
+categorical__Country_PL
+categorical__Country_PR
+categorical__Country_PS
+categorical__Country_PT
+categorical__Country_PY
+categorical__Country_RO
+categorical__Country_RS
+categorical__Country_RU
+categorical__Country_SA
+categorical__Country_SE
+categorical__Country_SG
+categorical__Country_SI
+categorical__Country_SK
+categorical__Country_SV
+categorical__Country_TH
+categorical__Country_TR
+categorical__Country_TW
+categorical__Country_TZ
+categorical__Country_UA
+categorical__Country_US
+categorical__Country_UZ
+categorical__Country_VE
+categorical__Country_VG
+categorical__Country_VN
+categorical__Country_ZA
+categorical__Country_ZM
+categorical__Country_infrequent_sklearn
+categorical__Browser Name and Version_Android 2.0
+categorical__Browser Name and Version_Android 2.0.0.2416
+categorical__Browser Name and Version_Android 2.0.0.2417
+categorical__Browser Name and Version_Android 2.0.0.2418
+categorical__Browser Name and Version_Android 2.0.0.2419
+categorical__Browser Name and Version_Android 2.0.0.2420
+categorical__Browser Name and Version_Android 2.0.0.2421
+categorical__Browser Name and Version_Android 2.0.0.2422
+categorical__Browser Name and Version_Android 2.0.0.2423
+categorical__Browser Name and Version_Android 2.0.0.2424
+categorical__Browser Name and Version_Android 2.0.0.2425
+categorical__Browser Name and Version_Android 2.0.0.2431
+categorical__Browser Name and Version_Android 2.0.0.2433
+categorical__Browser Name and Version_Android 2.0.0.2434
+categorical__Browser Name and Version_Android 2.0.0.2435
+categorical__Browser Name and Version_Android 2.0.0.2437
+categorical__Browser Name and Version_Android 2.0.0.2438
+categorical__Browser Name and Version_Android 2.0.0.2439
+categorical__Browser Name and Version_Android 2.0.0.2445
+categorical__Browser Name and Version_Android 2.0.0.2446
+categorical__Browser Name and Version_Android 2.0.0.2447
+categorical__Browser Name and Version_Android 2.0.0.2451
+categorical__Browser Name and Version_Android 2.0.0.2452
+categorical__Browser Name and Version_Android 2.0.0.2453
+categorical__Browser Name and Version_Android 2.0.0.2454
+categorical__Browser Name and Version_Android 2.0.0.2456
+categorical__Browser Name and Version_Android 2.0.0.2457
+categorical__Browser Name and Version_Android 2.0.0.2458
+categorical__Browser Name and Version_Android 2.0.0.2460
+categorical__Browser Name and Version_Android 2.0.0.2465
+categorical__Browser Name and Version_Android 2.2.0.2591
+categorical__Browser Name and Version_Android 2.2.2
+categorical__Browser Name and Version_Android 2.2.2.2633
+categorical__Browser Name and Version_Android 2.2.2.2634
+categorical__Browser Name and Version_Android 2.3.3
+categorical__Browser Name and Version_Android 2.3.3.2637
+categorical__Browser Name and Version_Android 2.3.3.2639
+categorical__Browser Name and Version_Android 2.3.3.2660
+categorical__Browser Name and Version_Android 2.3.3.2672
+categorical__Browser Name and Version_Android 2.3.4
+categorical__Browser Name and Version_Android 2.3.6
+categorical__Browser Name and Version_AwarioSmartBot 1.0
+categorical__Browser Name and Version_Chrome 37.0.2062.690
+categorical__Browser Name and Version_Chrome 37.0.2062.736
+categorical__Browser Name and Version_Chrome 64.0.3282
+categorical__Browser Name and Version_Chrome 66.0.3359
+categorical__Browser Name and Version_Chrome 66.0.3359.6
+categorical__Browser Name and Version_Chrome 67.0.3396
+categorical__Browser Name and Version_Chrome 68.0.3440.14
+categorical__Browser Name and Version_Chrome 69.0.3497.16
+categorical__Browser Name and Version_Chrome 69.0.3497.17.19
+categorical__Browser Name and Version_Chrome 69.0.3497.17.20
+categorical__Browser Name and Version_Chrome 69.0.3497.17.21
+categorical__Browser Name and Version_Chrome 69.0.3497.17.22
+categorical__Browser Name and Version_Chrome 69.0.3497.17.23
+categorical__Browser Name and Version_Chrome 69.0.3497.17.24
+categorical__Browser Name and Version_Chrome 69.0.3497.17.27
+categorical__Browser Name and Version_Chrome 69.0.3497.17.28
+categorical__Browser Name and Version_Chrome 69.0.3497.17.30
+categorical__Browser Name and Version_Chrome 70.0.3538.957.958
+categorical__Browser Name and Version_Chrome 71.0.3578.34
+categorical__Browser Name and Version_Chrome 71.0.3578.35
+categorical__Browser Name and Version_Chrome 71.0.3578.36
+categorical__Browser Name and Version_Chrome 71.0.3578.37
+categorical__Browser Name and Version_Chrome 71.0.3578.40.46
+categorical__Browser Name and Version_Chrome 71.0.3578.40.50
+categorical__Browser Name and Version_Chrome 72.0.3626
+categorical__Browser Name and Version_Chrome 72.0.3626.105
+categorical__Browser Name and Version_Chrome 72.0.3626.106
+categorical__Browser Name and Version_Chrome 72.0.3626.108
+categorical__Browser Name and Version_Chrome 72.0.3626.115
+categorical__Browser Name and Version_Chrome 72.0.3626.116
+categorical__Browser Name and Version_Chrome 72.0.3626.120
+categorical__Browser Name and Version_Chrome 72.0.3626.121
+categorical__Browser Name and Version_Chrome 72.0.3626.51
+categorical__Browser Name and Version_Chrome 72.0.3626.52
+categorical__Browser Name and Version_Chrome 72.0.3626.53
+categorical__Browser Name and Version_Chrome 72.0.3626.54
+categorical__Browser Name and Version_Chrome 72.0.3626.55
+categorical__Browser Name and Version_Chrome 72.0.3626.56
+categorical__Browser Name and Version_Chrome 72.0.3626.57
+categorical__Browser Name and Version_Chrome 72.0.3626.58
+categorical__Browser Name and Version_Chrome 72.0.3626.59
+categorical__Browser Name and Version_Chrome 72.0.3626.60
+categorical__Browser Name and Version_Chrome 72.0.3626.61
+categorical__Browser Name and Version_Chrome 72.0.3626.62
+categorical__Browser Name and Version_Chrome 72.0.3626.63
+categorical__Browser Name and Version_Chrome 72.0.3626.64
+categorical__Browser Name and Version_Chrome 72.0.3626.66
+categorical__Browser Name and Version_Chrome 72.0.3626.67
+categorical__Browser Name and Version_Chrome 72.0.3626.68
+categorical__Browser Name and Version_Chrome 72.0.3626.69
+categorical__Browser Name and Version_Chrome 72.0.3626.70
+categorical__Browser Name and Version_Chrome 72.0.3626.71
+categorical__Browser Name and Version_Chrome 72.0.3626.72
+categorical__Browser Name and Version_Chrome 72.0.3626.73
+categorical__Browser Name and Version_Chrome 72.0.3626.74
+categorical__Browser Name and Version_Chrome 72.0.3626.75
+categorical__Browser Name and Version_Chrome 72.0.3626.76
+categorical__Browser Name and Version_Chrome 72.0.3626.77
+categorical__Browser Name and Version_Chrome 72.0.3626.78
+categorical__Browser Name and Version_Chrome 72.0.3626.79
+categorical__Browser Name and Version_Chrome 72.0.3626.80
+categorical__Browser Name and Version_Chrome 72.0.3626.81
+categorical__Browser Name and Version_Chrome 72.0.3626.82
+categorical__Browser Name and Version_Chrome 72.0.3626.85
+categorical__Browser Name and Version_Chrome 72.0.3626.86
+categorical__Browser Name and Version_Chrome 72.0.3626.88
+categorical__Browser Name and Version_Chrome 72.0.3626.89
+categorical__Browser Name and Version_Chrome 72.0.3626.90
+categorical__Browser Name and Version_Chrome 72.0.3626.92
+categorical__Browser Name and Version_Chrome 73.0.3654
+categorical__Browser Name and Version_Chrome 78.0.3904
+categorical__Browser Name and Version_Chrome 78.0.3904.187
+categorical__Browser Name and Version_Chrome 79.0.3945.192
+categorical__Browser Name and Version_Chrome 79.0.3945.192.193
+categorical__Browser Name and Version_Chrome 79.0.3945.192.194
+categorical__Browser Name and Version_Chrome 79.0.3945.192.195
+categorical__Browser Name and Version_Chrome 79.0.3945.192.196
+categorical__Browser Name and Version_Chrome 79.0.3945.192.197
+categorical__Browser Name and Version_Chrome 79.0.3945.192.198
+categorical__Browser Name and Version_Chrome 79.0.3945.192.199
+categorical__Browser Name and Version_Chrome 79.0.3945.192.200
+categorical__Browser Name and Version_Chrome 79.0.3945.192.201
+categorical__Browser Name and Version_Chrome 79.0.3945.192.202
+categorical__Browser Name and Version_Chrome 79.0.3945.192.203
+categorical__Browser Name and Version_Chrome 79.0.3945.192.204
+categorical__Browser Name and Version_Chrome 79.0.3945.192.205
+categorical__Browser Name and Version_Chrome 79.0.3945.192.206
+categorical__Browser Name and Version_Chrome 79.0.3945.192.209
+categorical__Browser Name and Version_Chrome 79.0.3945.192.210
+categorical__Browser Name and Version_Chrome 79.0.3945.192.213
+categorical__Browser Name and Version_Chrome 79.0.3945.192.218
+categorical__Browser Name and Version_Chrome 80.0.3987.223.232
+categorical__Browser Name and Version_Chrome 80.0.3987.236
+categorical__Browser Name and Version_Chrome 80.0.3987.240.241
+categorical__Browser Name and Version_Chrome 81.0.4044.278
+categorical__Browser Name and Version_Chrome 82.0.4085
+categorical__Browser Name and Version_Chrome 83.0.4103.294
+categorical__Browser Name and Version_Chrome 83.0.4103.308
+categorical__Browser Name and Version_Chrome 83.0.4103.309
+categorical__Browser Name and Version_Chrome 84.0.4147.338.339
+categorical__Browser Name and Version_Chrome 84.0.4147.340.341
+categorical__Browser Name and Version_Chrome 85.0.4158
+categorical__Browser Name and Version_Chrome 85.0.4163
+categorical__Browser Name and Version_Chrome 85.0.4175
+categorical__Browser Name and Version_Chrome 85.0.4183
+categorical__Browser Name and Version_Chrome 86.0.4191
+categorical__Browser Name and Version_Chrome 86.0.4202
+categorical__Browser Name and Version_Chrome 86.0.4240.367
+categorical__Browser Name and Version_Chrome 86.0.4240.375
+categorical__Browser Name and Version_Chrome 86.0.4240.378
+categorical__Browser Name and Version_Chrome 86.0.4240.378.379
+categorical__Browser Name and Version_Chrome 87.0.4280.408.411
+categorical__Browser Name and Version_Chrome 88.0.4323
+categorical__Browser Name and Version_Chrome 90.0.4411
+categorical__Browser Name and Version_Chrome Mobile 18.0.1025
+categorical__Browser Name and Version_Chrome Mobile 46.0.2490
+categorical__Browser Name and Version_Chrome Mobile 48.0.2564
+categorical__Browser Name and Version_Chrome Mobile 49.0.2623
+categorical__Browser Name and Version_Chrome Mobile 50.0.2661
+categorical__Browser Name and Version_Chrome Mobile 51.0.2704
+categorical__Browser Name and Version_Chrome Mobile 53.0.2785
+categorical__Browser Name and Version_Chrome Mobile 63.0.3239
+categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2897
+categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2901
+categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2903
+categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2904
+categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2905
+categorical__Browser Name and Version_Chrome Mobile 74.0.3729
+categorical__Browser Name and Version_Chrome Mobile 78.0.3904
+categorical__Browser Name and Version_Chrome Mobile 80.0.3987
+categorical__Browser Name and Version_Chrome Mobile 80.0.3987.3058
+categorical__Browser Name and Version_Chrome Mobile 80.0.3987.3058.3063
+categorical__Browser Name and Version_Chrome Mobile 80.0.3987.3058.3070
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1923
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1924
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1925
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1926
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1927
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1928
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1929
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1930
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1931
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1932
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1933
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1934
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1935
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1936
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1937
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1938
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1939
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1940
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1941
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1942
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1943
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1944
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1945
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1946
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1947
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1948
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1949
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1950
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1951
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1952
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1953
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1954
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1955
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1956
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1957
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1958
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1959
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1960
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1961
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1962
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1963
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1964
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1965
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1967
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1968
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1969
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1970
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1971
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1973
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1974
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1975
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1977
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1978
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1979
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1980
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1981
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1982
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1984
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1985
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1989
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1990
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1991
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1994
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2000
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2002
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2004
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2008
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2026
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2038
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2088
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2090
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2092
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2094
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2137
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2150
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2155
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2161
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2171
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2180
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2190
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2208
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2215
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917.2918
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917.2919
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917.2920
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917.2921
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917.2983
+categorical__Browser Name and Version_Chrome Mobile 81.0.4044.3104.3113
+categorical__Browser Name and Version_Chrome Mobile 84.0.4147
+categorical__Browser Name and Version_Chrome Mobile 86.0.4240
+categorical__Browser Name and Version_Chrome Mobile 87.0.4280
+categorical__Browser Name and Version_Chrome Mobile 88.0.4324
+categorical__Browser Name and Version_Chrome Mobile WebView 30.0.0.2265
+categorical__Browser Name and Version_Chrome Mobile WebView 30.0.0.2265.2269
+categorical__Browser Name and Version_Chrome Mobile WebView 30.0.0.2265.2272
+categorical__Browser Name and Version_Chrome Mobile WebView 43.0.2357
+categorical__Browser Name and Version_Chrome Mobile WebView 44.0.2403
+categorical__Browser Name and Version_Chrome Mobile WebView 50.0.2661
+categorical__Browser Name and Version_Chrome Mobile WebView 60.0.3112
+categorical__Browser Name and Version_Chrome Mobile WebView 69.0.3497
+categorical__Browser Name and Version_Chrome Mobile WebView 78.0.3904
+categorical__Browser Name and Version_Chrome Mobile WebView 79.0.3945
+categorical__Browser Name and Version_Chrome Mobile WebView 80.0.3987
+categorical__Browser Name and Version_Chrome Mobile WebView 81.0.4044
+categorical__Browser Name and Version_Chrome Mobile WebView 85.0.4183
+categorical__Browser Name and Version_Chrome Mobile WebView 87.0.4280
+categorical__Browser Name and Version_Chrome Mobile WebView 87.0.4280.2259
+categorical__Browser Name and Version_Chrome Mobile WebView 88.0.4324
+categorical__Browser Name and Version_Chrome Mobile iOS 50.0.2661
+categorical__Browser Name and Version_Chrome Mobile iOS 51.0.2704
+categorical__Browser Name and Version_Chrome Mobile iOS 66.0.3359
+categorical__Browser Name and Version_Chrome Mobile iOS 66.0.3359.3441
+categorical__Browser Name and Version_Chrome Mobile iOS 71.0.3578
+categorical__Browser Name and Version_Crawler 1.2
+categorical__Browser Name and Version_Edge 81.0.416
+categorical__Browser Name and Version_Edge 87.0.664
+categorical__Browser Name and Version_Edge Mobile 45.7.2
+categorical__Browser Name and Version_Edge Mobile 46.1.2
+categorical__Browser Name and Version_Firefox 20.0
+categorical__Browser Name and Version_Firefox 20.0.0.1601
+categorical__Browser Name and Version_Firefox 20.0.0.1602
+categorical__Browser Name and Version_Firefox 20.0.0.1603
+categorical__Browser Name and Version_Firefox 20.0.0.1604
+categorical__Browser Name and Version_Firefox 20.0.0.1605
+categorical__Browser Name and Version_Firefox 20.0.0.1606
+categorical__Browser Name and Version_Firefox 20.0.0.1607
+categorical__Browser Name and Version_Firefox 20.0.0.1608
+categorical__Browser Name and Version_Firefox 20.0.0.1610
+categorical__Browser Name and Version_Firefox 20.0.0.1611
+categorical__Browser Name and Version_Firefox 20.0.0.1612
+categorical__Browser Name and Version_Firefox 20.0.0.1614
+categorical__Browser Name and Version_Firefox 20.0.0.1615
+categorical__Browser Name and Version_Firefox 20.0.0.1616
+categorical__Browser Name and Version_Firefox 20.0.0.1618
+categorical__Browser Name and Version_Firefox 20.0.0.1620
+categorical__Browser Name and Version_Firefox 20.0.0.1626
+categorical__Browser Name and Version_Firefox 20.0.0.1627
+categorical__Browser Name and Version_Firefox 20.0.0.1631
+categorical__Browser Name and Version_Firefox 20.0.0.1634
+categorical__Browser Name and Version_Firefox 20.0.0.1646
+categorical__Browser Name and Version_Firefox 20.0.0.1647
+categorical__Browser Name and Version_Firefox 20.0.0.1648
+categorical__Browser Name and Version_Firefox 20.0.0.1660
+categorical__Browser Name and Version_Firefox 20.0.0.1667
+categorical__Browser Name and Version_Firefox 20.0.0.1670
+categorical__Browser Name and Version_Firefox 20.0.0.1673
+categorical__Browser Name and Version_Firefox 20.0.0.1678
+categorical__Browser Name and Version_Firefox 20.0.0.1681
+categorical__Browser Name and Version_Firefox 20.0.0.1689
+categorical__Browser Name and Version_Firefox 20.0.0.1703
+categorical__Browser Name and Version_Firefox 20.0.0.1707
+categorical__Browser Name and Version_Firefox 20.0.0.1709
+categorical__Browser Name and Version_Firefox 20.0.0.1722
+categorical__Browser Name and Version_Firefox 20.0.0.1727
+categorical__Browser Name and Version_Firefox 20.0.0.1736
+categorical__Browser Name and Version_Firefox 20.0.0.1754
+categorical__Browser Name and Version_Firefox 20.0.0.1763
+categorical__Browser Name and Version_Firefox 20.0.0.1771
+categorical__Browser Name and Version_Firefox 20.0.0.1775
+categorical__Browser Name and Version_Firefox 20.0.0.1780
+categorical__Browser Name and Version_Firefox 20.0.0.1782
+categorical__Browser Name and Version_Firefox 20.0.0.1823
+categorical__Browser Name and Version_Firefox 20.0.0.1850
+categorical__Browser Name and Version_Firefox 20.0.0.1868
+categorical__Browser Name and Version_Firefox 20.0.0.1917
+categorical__Browser Name and Version_Firefox Mobile 48.0
+categorical__Browser Name and Version_Firefox Mobile 48.0.0.3128
+categorical__Browser Name and Version_Firefox Mobile 48.0.0.3128.3129
+categorical__Browser Name and Version_Firefox Mobile 48.0.0.3128.3131
+categorical__Browser Name and Version_Firefox Mobile 48.0.0.3128.3134
+categorical__Browser Name and Version_Firefox Mobile 48.0.0.3128.3143
+categorical__Browser Name and Version_Firefox Mobile 64.0
+categorical__Browser Name and Version_Firefox Mobile 68.0
+categorical__Browser Name and Version_Firefox Mobile 68.0.0.3001
+categorical__Browser Name and Version_Firefox Mobile 79.0
+categorical__Browser Name and Version_Firefox Mobile 84.0
+categorical__Browser Name and Version_Google 86.0.276299193
+categorical__Browser Name and Version_IE Mobile 11.0
+categorical__Browser Name and Version_IE Mobile 11.0.0.3231
+categorical__Browser Name and Version_IE Mobile 11.0.0.3232
+categorical__Browser Name and Version_IE Mobile 11.0.0.3243
+categorical__Browser Name and Version_Iron 66.0.3450.1084
+categorical__Browser Name and Version_Iron 66.0.3450.1085
+categorical__Browser Name and Version_Iron 66.0.3450.1087
+categorical__Browser Name and Version_Iron 66.0.3450.1089
+categorical__Browser Name and Version_Iron 66.0.3450.1091
+categorical__Browser Name and Version_Iron 66.0.3450.1093
+categorical__Browser Name and Version_Iron 66.0.3450.1094
+categorical__Browser Name and Version_Iron 66.0.3450.1098
+categorical__Browser Name and Version_Iron 66.0.3450.1100
+categorical__Browser Name and Version_Iron 66.0.3450.1106
+categorical__Browser Name and Version_Linkbot 1.0
+categorical__Browser Name and Version_MetaJobBot 
+categorical__Browser Name and Version_MiuiBrowser 11.10.18
+categorical__Browser Name and Version_MiuiBrowser 12.5.10
+categorical__Browser Name and Version_MiuiBrowser 12.6.5
+categorical__Browser Name and Version_Mobile Safari 12.1.2.3433
+categorical__Browser Name and Version_Mobile Safari 13.0
+categorical__Browser Name and Version_Mobile Safari 13.1.1
+categorical__Browser Name and Version_Mobile Safari 5.1
+categorical__Browser Name and Version_Mobile Safari 6.0.0.3605
+categorical__Browser Name and Version_Mobile Safari UI/WKWebView 
+categorical__Browser Name and Version_NaverRobot 
+categorical__Browser Name and Version_NetFront 
+categorical__Browser Name and Version_Opera 65.0.3467
+categorical__Browser Name and Version_Opera Mini 19.0.2254
+categorical__Browser Name and Version_Opera Mini 20.0.2254
+categorical__Browser Name and Version_Opera Mini 5.0
+categorical__Browser Name and Version_Opera Mobile 47.2.2254
+categorical__Browser Name and Version_Opera Mobile 50.5.2426
+categorical__Browser Name and Version_Opera Mobile 52.1.2254
+categorical__Browser Name and Version_Opera Mobile 52.1.2254.2274
+categorical__Browser Name and Version_Opera Mobile 52.1.2254.2275
+categorical__Browser Name and Version_Opera Mobile 52.1.2254.2280
+categorical__Browser Name and Version_Opera Mobile 52.1.2254.2306
+categorical__Browser Name and Version_Opera Mobile 52.1.2254.2319
+categorical__Browser Name and Version_Opera Mobile 52.1.2254.2390
+categorical__Browser Name and Version_Opera Mobile 52.1.2254.2411
+categorical__Browser Name and Version_Opera Mobile 56.1.2780
+categorical__Browser Name and Version_Other 
+categorical__Browser Name and Version_Other 1.0.0.3168
+categorical__Browser Name and Version_Other 1.0.0.3168.3170
+categorical__Browser Name and Version_Safari 11.1.1.1080
+categorical__Browser Name and Version_Safari 11.1.1.1081
+categorical__Browser Name and Version_Safari 11.1.1.1082
+categorical__Browser Name and Version_Safari 11.1.1.1086
+categorical__Browser Name and Version_Safari 11.1.1.1088
+categorical__Browser Name and Version_Safari 11.1.1.1095
+categorical__Browser Name and Version_Safari 11.1.1.1099
+categorical__Browser Name and Version_Safari 11.1.1.1102
+categorical__Browser Name and Version_Safari 11.1.1.1105
+categorical__Browser Name and Version_Safari 11.1.1.1126
+categorical__Browser Name and Version_Samsung Internet 11.2
+categorical__Browser Name and Version_Samsung Internet 6.4
+categorical__Browser Name and Version_Snapchat 10.76.5
+categorical__Browser Name and Version_Snapchat 11.8.1
+categorical__Browser Name and Version_UC Browser 13.1.2
+categorical__Browser Name and Version_UC Browser 13.1.8
+categorical__Browser Name and Version_VLC 3.0.0-git
+categorical__Browser Name and Version_ZipppBot 0.11
+categorical__Browser Name and Version_okhttp 3.8.1
+categorical__Browser Name and Version_startmebot 1.0
+categorical__Browser Name and Version_infrequent_sklearn
+categorical__OS Name and Version_Android 10.0.99
+categorical__OS Name and Version_Android 12.0
+categorical__OS Name and Version_Android 13.0
+categorical__OS Name and Version_Android 2.0
+categorical__OS Name and Version_Android 2.2
+categorical__OS Name and Version_Android 2.2.1
+categorical__OS Name and Version_Android 2.3.3
+categorical__OS Name and Version_Android 2.3.5
+categorical__OS Name and Version_Android 2.3.6
+categorical__OS Name and Version_Android 4.0.3
+categorical__OS Name and Version_Android 4.1
+categorical__OS Name and Version_Android 4.1.1
+categorical__OS Name and Version_Android 4.2.3
+categorical__OS Name and Version_Android 4.4.3
+categorical__OS Name and Version_Android 5.0
+categorical__OS Name and Version_Android 5.2.2
+categorical__OS Name and Version_Android 5.4.3
+categorical__OS Name and Version_Android 5.5.1
+categorical__OS Name and Version_Android 6.0.1
+categorical__OS Name and Version_Android 6.0.2
+categorical__OS Name and Version_Android 6.0.99
+categorical__OS Name and Version_Android 6.3
+categorical__OS Name and Version_Android 6.9
+categorical__OS Name and Version_Android 7.0.99
+categorical__OS Name and Version_Android 7.1.2
+categorical__OS Name and Version_Android 8.1
+categorical__OS Name and Version_Android 9.0.1
+categorical__OS Name and Version_Android 9.7
+categorical__OS Name and Version_BlackBerry OS 7.0.0
+categorical__OS Name and Version_Chrome OS 11316.123.0
+categorical__OS Name and Version_Chrome OS 12105.100.0
+categorical__OS Name and Version_Chrome OS 12239.67.0
+categorical__OS Name and Version_Chrome OS 12499.66.0
+categorical__OS Name and Version_Chrome OS 12607.82.0
+categorical__OS Name and Version_Chrome OS 12739.106.0
+categorical__OS Name and Version_Chrome OS 12739.29.0
+categorical__OS Name and Version_Chrome OS 13020.55.1
+categorical__OS Name and Version_Chrome OS 13020.67.3
+categorical__OS Name and Version_Chrome OS 13099.19.0
+categorical__OS Name and Version_Chrome OS 13099.30.0
+categorical__OS Name and Version_Chrome OS 13280.0.0
+categorical__OS Name and Version_Chrome OS 13295.0.0
+categorical__OS Name and Version_Chrome OS 13310.24.0
+categorical__OS Name and Version_Chrome OS 13310.74.1
+categorical__OS Name and Version_Chrome OS 13421.73.0
+categorical__OS Name and Version_Chrome OS 13505.73.0
+categorical__OS Name and Version_Chrome OS 13597.84.0
+categorical__OS Name and Version_Chrome OS 13729.16.0
+categorical__OS Name and Version_Chrome OS 13729.29.0
+categorical__OS Name and Version_Chrome OS 13729.56.0
+categorical__OS Name and Version_Chrome OS 13778.0.0
+categorical__OS Name and Version_Chrome OS 5978.98.0
+categorical__OS Name and Version_Chromecast 1.36.157768
+categorical__OS Name and Version_Chromecast 1.36.159268
+categorical__OS Name and Version_Chromecast 1.49.230269
+categorical__OS Name and Version_Chromecast 1.52.241809
+categorical__OS Name and Version_Chromecast 1.52.251747
+categorical__OS Name and Version_Chromecast 1.54.250118
+categorical__OS Name and Version_Fedora 1.9.0
+categorical__OS Name and Version_KaiOS 2.5
+categorical__OS Name and Version_KaiOS 2.5.1
+categorical__OS Name and Version_KaiOS 2.5.4
+categorical__OS Name and Version_Mac OS X 10.0
+categorical__OS Name and Version_Mac OS X 10.11.6
+categorical__OS Name and Version_Mac OS X 10.12.3
+categorical__OS Name and Version_Mac OS X 10.12.5
+categorical__OS Name and Version_Mac OS X 10.13.3
+categorical__OS Name and Version_Mac OS X 10.13.5
+categorical__OS Name and Version_Mac OS X 10.14.0
+categorical__OS Name and Version_Mac OS X 10.14.6
+categorical__OS Name and Version_Mac OS X 10.3.4
+categorical__OS Name and Version_Mac OS X 10.5.6
+categorical__OS Name and Version_Mac OS X 10.6.1
+categorical__OS Name and Version_Mac OS X 10.6.8
+categorical__OS Name and Version_Mac OS X 10.7.2
+categorical__OS Name and Version_Mac OS X 10.8.4
+categorical__OS Name and Version_Mac OS X 10.9
+categorical__OS Name and Version_Mac OS X 10.9.4
+categorical__OS Name and Version_Mac OS X 10.9.5
+categorical__OS Name and Version_Mac OS X 11.2.2
+categorical__OS Name and Version_Mac OS X 11.3.0
+categorical__OS Name and Version_Mac OS X 11.6.3
+categorical__OS Name and Version_MeeGo 
+categorical__OS Name and Version_Other 
+categorical__OS Name and Version_PROSONIC 2017
+categorical__OS Name and Version_Ubuntu 12.4
+categorical__OS Name and Version_Ubuntu 16.4
+categorical__OS Name and Version_Windows 95
+categorical__OS Name and Version_Windows Phone 7.5
+categorical__OS Name and Version_Windows Phone 8.1
+categorical__OS Name and Version_Windows XP
+categorical__OS Name and Version_iOS 
+categorical__OS Name and Version_iOS 10.0.1
+categorical__OS Name and Version_iOS 10.1
+categorical__OS Name and Version_iOS 10.1.1
+categorical__OS Name and Version_iOS 10.2.1
+categorical__OS Name and Version_iOS 11.0.1
+categorical__OS Name and Version_iOS 11.1.2
+categorical__OS Name and Version_iOS 11.2.2
+categorical__OS Name and Version_iOS 11.2.5
+categorical__OS Name and Version_iOS 11.2.6
+categorical__OS Name and Version_iOS 12
+categorical__OS Name and Version_iOS 12.0
+categorical__OS Name and Version_iOS 12.1.3
+categorical__OS Name and Version_iOS 12.3.2
+categorical__OS Name and Version_iOS 12.4.2
+categorical__OS Name and Version_iOS 12.4.4
+categorical__OS Name and Version_iOS 12.4.6
+categorical__OS Name and Version_iOS 12.5
+categorical__OS Name and Version_iOS 12.5.3
+categorical__OS Name and Version_iOS 12.5.4
+categorical__OS Name and Version_iOS 13.1.1
+categorical__OS Name and Version_iOS 13.1.3
+categorical__OS Name and Version_iOS 13.2.1
+categorical__OS Name and Version_iOS 13.4
+categorical__OS Name and Version_iOS 13.5
+categorical__OS Name and Version_iOS 13.5.1
+categorical__OS Name and Version_iOS 13.5.5
+categorical__OS Name and Version_iOS 13.6
+categorical__OS Name and Version_iOS 14.0.1
+categorical__OS Name and Version_iOS 14.1
+categorical__OS Name and Version_iOS 14.2.1
+categorical__OS Name and Version_iOS 14.7
+categorical__OS Name and Version_iOS 15.0
+categorical__OS Name and Version_iOS 2.4.1
+categorical__OS Name and Version_iOS 4.2.1
+categorical__OS Name and Version_iOS 4.3
+categorical__OS Name and Version_iOS 5.1.1
+categorical__OS Name and Version_iOS 6.1.3
+categorical__OS Name and Version_iOS 6.1.6
+categorical__OS Name and Version_iOS 7.0
+categorical__OS Name and Version_iOS 7.1
+categorical__OS Name and Version_iOS 8.0
+categorical__OS Name and Version_iOS 8.1.1
+categorical__OS Name and Version_iOS 8.1.3
+categorical__OS Name and Version_iOS 8.2
+categorical__OS Name and Version_iOS 9.0.2
+categorical__OS Name and Version_iOS 9.3
+categorical__OS Name and Version_iOS 9.3.1
+categorical__OS Name and Version_iOS 9.3.2
+categorical__OS Name and Version_iOS 9.3.3
+categorical__OS Name and Version_iOS 9.3.4
+categorical__OS Name and Version_iOS 9.3.6
+categorical__OS Name and Version_infrequent_sklearn
+categorical__Device Type_bot
+categorical__Device Type_desktop
+categorical__Device Type_mobile
+categorical__Device Type_tablet
+categorical__Device Type_unknown
+categorical__Device Type_infrequent_sklearn

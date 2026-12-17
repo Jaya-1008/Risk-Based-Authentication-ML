@@ -1,0 +1,21 @@
+{
+    "source": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\original\\archive.zip",
+    "test_dataset": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\processed\\common_test_raw.csv",
+    "test_user_list": "C:\\Users\\jayas\\OneDrive\\Semester-5\\FDS\\RBA_FDS_Project\\data\\processed\\common_test_users.csv",
+    "random_seed": 42,
+    "test_fraction_of_takeover_users": 0.2,
+    "max_normal_test_users": 10000,
+    "all_distinct_users_found": 4304857,
+    "takeover_associated_users_found": 138,
+    "normal_only_users_found": 4304719,
+    "takeover_users_in_test": 28,
+    "normal_only_users_in_test": 10000,
+    "test_rows": 39470,
+    "distinct_test_users": 10028,
+    "normal_records": 39441,
+    "takeover_records": 29,
+    "test_takeover_percentage": 0.073474,
+    "positive_users_in_test": 28,
+    "user_level_split": true,
+    "note": "This is a sampled test cohort, not a prevalence-representative random sample of all original login records."
+}

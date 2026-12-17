@@ -1,0 +1,371 @@
+Rank,Feature,Importance
+1,categorical__Browser Name and Version_Chrome 79.0.3945.192.218,0.16740700652304902
+2,categorical__Country_RO,0.1444422422539124
+3,categorical__Country_NO,0.11021009595234327
+4,categorical__Device Type_mobile,0.0674275649453823
+5,categorical__Device Type_desktop,0.054734398073114934
+6,categorical__OS Name and Version_Mac OS X 10.14.6,0.053799871858661946
+7,categorical__Country_US,0.037096910411854714
+8,numeric__Login Month,0.034330338934093006
+9,numeric__Login Hour,0.02917210081470562
+10,numeric__Login Day of Week,0.018925719103975478
+11,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1950,0.017724818717069796
+12,categorical__Country_IT,0.01345738653402121
+13,categorical__OS Name and Version_Android 5.5.1,0.013336537662237542
+14,categorical__OS Name and Version_iOS 11.2.6,0.012819077247524624
+15,categorical__Country_ID,0.011490750565134886
+16,categorical__Country_BR,0.0109986054072078
+17,categorical__OS Name and Version_iOS 13.4,0.008926542107329558
+18,categorical__Country_CA,0.008773252973343321
+19,categorical__Browser Name and Version_Chrome 79.0.3945.192.205,0.007857287241713432
+20,categorical__Browser Name and Version_Chrome 67.0.3396,0.007043205500076787
+21,categorical__OS Name and Version_Android 9.7,0.00645584993620331
+22,numeric__Is Weekend,0.006041613232133908
+23,categorical__Browser Name and Version_Chrome 79.0.3945.192.198,0.005735838770490278
+24,categorical__Browser Name and Version_Chrome Mobile 81.0.4044,0.005130705797411526
+25,categorical__Browser Name and Version_Chrome 73.0.3654,0.004775923979798794
+26,categorical__OS Name and Version_Chrome OS 12499.66.0,0.004670318588872147
+27,numeric__Round-Trip Time [ms],0.004547080867574996
+28,categorical__Browser Name and Version_Chrome 72.0.3626.68,0.004493431364331999
+29,categorical__Browser Name and Version_Chrome 69.0.3497.17.23,0.004399075247774529
+30,categorical__Browser Name and Version_Chrome 69.0.3497.16,0.004382921081037205
+31,categorical__Browser Name and Version_Chrome 69.0.3497.17.21,0.0043760438307634
+32,categorical__Country_DK,0.004014414496649975
+33,categorical__Browser Name and Version_Chrome 72.0.3626.74,0.003963663824445932
+34,numeric__RTT Missing,0.003847540764982589
+35,categorical__OS Name and Version_iOS 8.2,0.0036600502193374416
+36,categorical__Browser Name and Version_Firefox 20.0.0.1673,0.003430494354925401
+37,categorical__Browser Name and Version_Chrome 69.0.3497.17.20,0.0034258506138282767
+38,categorical__Browser Name and Version_Chrome 69.0.3497.17.22,0.0033392206223120486
+39,categorical__OS Name and Version_Android 13.0,0.003302293932527987
+40,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1934,0.0031856352593165687
+41,categorical__Browser Name and Version_Edge 81.0.416,0.0031788217790272794
+42,categorical__OS Name and Version_iOS 14.2.1,0.0029432833221238776
+43,categorical__Browser Name and Version_infrequent_sklearn,0.002760541687334771
+44,categorical__Device Type_tablet,0.0027434028654555955
+45,categorical__OS Name and Version_Android 4.0.3,0.002670875028098732
+46,categorical__Browser Name and Version_Chrome 90.0.4411,0.002465893054987074
+47,categorical__OS Name and Version_iOS 7.1,0.002331435871723581
+48,categorical__Browser Name and Version_Chrome 72.0.3626.54,0.0023227099374143485
+49,categorical__OS Name and Version_Android 4.1,0.002286244602330451
+50,categorical__Country_PL,0.0022689419359337897
+51,categorical__OS Name and Version_Android 2.2,0.0022554702508791914
+52,categorical__OS Name and Version_Chrome OS 5978.98.0,0.0020973088009693048
+53,categorical__Browser Name and Version_Opera Mobile 52.1.2254.2306,0.002032163134523068
+54,categorical__Country_GB,0.001999399735894465
+55,categorical__Browser Name and Version_Android 2.3.3.2672,0.0019730925739335544
+56,categorical__OS Name and Version_Chromecast 1.52.251747,0.0018661165691585555
+57,categorical__Browser Name and Version_Chrome 79.0.3945.192.201,0.0016587402251459207
+58,categorical__OS Name and Version_Android 6.0.99,0.0016094464043219755
+59,categorical__Browser Name and Version_Android 2.3.6,0.0015841172919592685
+60,categorical__Browser Name and Version_Chrome 79.0.3945.192,0.0015331176363073207
+61,categorical__Browser Name and Version_Chrome 86.0.4202,0.001505343675409024
+62,categorical__Browser Name and Version_Chrome 69.0.3497.17.24,0.0014750289752449865
+63,categorical__Country_infrequent_sklearn,0.0014623860021291837
+64,categorical__Browser Name and Version_Chrome 69.0.3497.17.19,0.0014573419536031865
+65,categorical__Browser Name and Version_Android 2.3.4,0.0014434304009124078
+66,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1927,0.0014117750591864377
+67,categorical__Browser Name and Version_Android 2.3.3.2660,0.0013432482346002561
+68,categorical__Country_LV,0.0012719724917221334
+69,categorical__Browser Name and Version_Chrome 79.0.3945.192.202,0.00124879799015061
+70,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1930,0.0010903436337463125
+71,categorical__Country_CL,0.001086748314322356
+72,categorical__Browser Name and Version_Chrome 72.0.3626.80,0.0010435327717969053
+73,categorical__Browser Name and Version_Opera Mobile 52.1.2254,0.0009759154295580839
+74,categorical__OS Name and Version_Chromecast 1.49.230269,0.0008938913697857003
+75,categorical__Browser Name and Version_Chrome 71.0.3578.40.50,0.0008742818910829563
+76,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1926,0.0008652177764604883
+77,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1925,0.0007737096098232712
+78,categorical__OS Name and Version_Chrome OS 12607.82.0,0.0007539928601890649
+79,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1923,0.0007336526234458359
+80,categorical__OS Name and Version_Android 6.9,0.0007175253205212333
+81,categorical__Browser Name and Version_Chrome 72.0.3626.77,0.0007172244077482226
+82,categorical__Browser Name and Version_Firefox 20.0.0.1610,0.00057411921487401
+83,categorical__Browser Name and Version_Chrome Mobile WebView 85.0.4183,0.0005623286040437968
+84,categorical__Country_UA,0.000556402385072407
+85,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1929,0.0005346187775216349
+86,categorical__OS Name and Version_Mac OS X 10.12.3,0.0005238755554740791
+87,categorical__Browser Name and Version_Chrome 71.0.3578.37,0.0004887677831811008
+88,categorical__Browser Name and Version_Android 2.3.3.2639,0.00045176442481442274
+89,categorical__Browser Name and Version_Chrome 72.0.3626.52,0.00044573881312547434
+90,categorical__Country_IN,0.0004432626958376152
+91,categorical__Browser Name and Version_Chrome 72.0.3626.92,0.00044072567797285716
+92,categorical__Browser Name and Version_Firefox 20.0,0.0004185511931348848
+93,categorical__Browser Name and Version_Chrome 72.0.3626.79,0.00040973390980473195
+94,categorical__Country_AU,0.0003748756433751526
+95,categorical__Browser Name and Version_Chrome 72.0.3626,0.0003715659471468799
+96,categorical__Browser Name and Version_Chrome 72.0.3626.78,0.00036704720015220184
+97,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1928,0.0003644984000825685
+98,categorical__OS Name and Version_Chromecast 1.54.250118,0.0003525097373589577
+99,categorical__Browser Name and Version_Chrome 72.0.3626.81,0.00035102755018931225
+100,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1943,0.00035012988501601677
+101,categorical__OS Name and Version_Android 10.0.99,0.00032032262842549686
+102,categorical__Browser Name and Version_Android 2.3.3,0.00031023750106258985
+103,categorical__OS Name and Version_Windows Phone 8.1,0.00030668509227947254
+104,categorical__Browser Name and Version_Chrome Mobile WebView 81.0.4044,0.00027349841687513175
+105,categorical__OS Name and Version_Android 2.3.3,0.00026571678196768997
+106,categorical__Browser Name and Version_Chrome 72.0.3626.53,0.0002605058268054498
+107,categorical__OS Name and Version_Android 5.4.3,0.00022880091006248442
+108,categorical__Browser Name and Version_Chrome 72.0.3626.51,0.00021994287808154992
+109,categorical__OS Name and Version_Chrome OS 13505.73.0,0.00018824328614438127
+110,categorical__OS Name and Version_Chrome OS 11316.123.0,0.00018512353004675595
+111,categorical__Country_DE,0.00016846872418849274
+112,categorical__Browser Name and Version_Chrome 79.0.3945.192.193,0.00016074122313119914
+113,categorical__Country_NL,0.00014610717755717147
+114,categorical__OS Name and Version_KaiOS 2.5,0.00013585247343497365
+115,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1933,0.00013244908875960238
+116,categorical__Browser Name and Version_Edge 87.0.664,0.00013242822911115328
+117,categorical__OS Name and Version_iOS 12.5.4,0.00011686621005578448
+118,categorical__Browser Name and Version_Chrome 69.0.3497.17.27,0.00011157668021759296
+119,categorical__Browser Name and Version_Chrome Mobile 63.0.3239,0.0001085794386609312
+120,categorical__Browser Name and Version_Chrome 79.0.3945.192.197,0.00010816856060276062
+121,categorical__Country_FR,9.378521316331908e-05
+122,categorical__Browser Name and Version_Chrome Mobile 48.0.2564,8.337567576588868e-05
+123,categorical__Browser Name and Version_Firefox 20.0.0.1618,8.330575145350884e-05
+124,categorical__Browser Name and Version_Chrome 79.0.3945.192.194,8.145174943443658e-05
+125,categorical__Browser Name and Version_Chrome 69.0.3497.17.28,8.076069406632436e-05
+126,categorical__Browser Name and Version_Opera Mobile 52.1.2254.2279,7.824583339373276e-05
+127,categorical__OS Name and Version_Mac OS X 11.6.3,7.762281566501299e-05
+128,categorical__OS Name and Version_Mac OS X 10.13.5,7.710950013415071e-05
+129,categorical__OS Name and Version_Chrome OS 12105.100.0,7.686820292623129e-05
+130,categorical__Browser Name and Version_Chrome 79.0.3945.192.200,7.620557952400762e-05
+131,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1962,7.424549280618315e-05
+132,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1971,7.086760344904944e-05
+133,categorical__Browser Name and Version_Chrome 79.0.3945.192.199,6.981464307158625e-05
+134,categorical__Browser Name and Version_Chrome 79.0.3945.192.196,6.854820081663611e-05
+135,categorical__Browser Name and Version_Chrome 79.0.3945.192.204,6.695463041306407e-05
+136,categorical__OS Name and Version_iOS 6.1.6,6.420434329949838e-05
+137,categorical__OS Name and Version_Android 5.0,6.259705239273495e-05
+138,categorical__Browser Name and Version_Opera Mini 19.0.2254,6.199580812556984e-05
+139,categorical__OS Name and Version_Mac OS X 11.3.0,6.0914996723046044e-05
+140,categorical__Browser Name and Version_Chrome 88.0.4323,6.0446463446996176e-05
+141,categorical__OS Name and Version_Mac OS X 10.8.4,5.8356445563079035e-05
+142,categorical__OS Name and Version_iOS 9.3.3,5.3882592379193506e-05
+143,categorical__Country_AR,5.290406530345871e-05
+144,categorical__OS Name and Version_infrequent_sklearn,5.175584985153753e-05
+145,categorical__Browser Name and Version_Firefox 20.0.0.1604,4.829389667850024e-05
+146,categorical__Browser Name and Version_Chrome Mobile WebView 30.0.0.2265.2272,3.804375885594091e-05
+147,categorical__Country_IL,3.584999419094293e-05
+148,categorical__Country_TH,3.477664778419116e-05
+149,categorical__Browser Name and Version_Firefox 20.0.0.1603,3.451325547661251e-05
+150,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1957,3.4205165727197145e-05
+151,categorical__Browser Name and Version_Chrome Mobile WebView 87.0.4280.2259,3.4049472660352954e-05
+152,categorical__Country_CZ,3.123033800494241e-05
+153,categorical__OS Name and Version_Android 2.3.6,3.0646839382731145e-05
+154,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1975,2.8742958686118406e-05
+155,categorical__Browser Name and Version_Firefox 20.0.0.1602,2.7803071413118103e-05
+156,categorical__OS Name and Version_iOS 12,2.7248814449073213e-05
+157,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2190,2.645318266713067e-05
+158,categorical__Browser Name and Version_Chrome 79.0.3945.192.195,2.4410597707187792e-05
+159,categorical__Browser Name and Version_Chrome 72.0.3626.62,2.3735943715317777e-05
+160,categorical__OS Name and Version_iOS 13.5,2.3478437696915094e-05
+161,categorical__Browser Name and Version_Firefox 20.0.0.1601,2.311306922436003e-05
+162,categorical__Browser Name and Version_Chrome 79.0.3945.192.203,2.283430584254194e-05
+163,categorical__Browser Name and Version_Mobile Safari 12.1.2.3433,2.281613950984668e-05
+164,categorical__Country_BI,2.2077739154412484e-05
+165,categorical__Country_NG,2.171182657132363e-05
+166,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917,2.1466296105269428e-05
+167,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1937,1.8683444657547067e-05
+168,categorical__Browser Name and Version_Chrome Mobile 80.0.3987,1.798787812617846e-05
+169,categorical__OS Name and Version_iOS 13.1.3,1.7819976821738724e-05
+170,categorical__Browser Name and Version_Chrome 72.0.3626.59,1.6170200787721677e-05
+171,categorical__Browser Name and Version_Firefox Mobile 64.0,1.6043170744713665e-05
+172,categorical__OS Name and Version_iOS 9.3.1,1.483396232597247e-05
+173,categorical__OS Name and Version_iOS 4.2.1,1.4732900168297767e-05
+174,categorical__Country_IR,1.4418562195725167e-05
+175,categorical__OS Name and Version_Android 4.1.1,1.4130471293246393e-05
+176,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1935,1.400114349643597e-05
+177,categorical__OS Name and Version_iOS 5.1.1,1.3416924040499084e-05
+178,categorical__Country_QA,1.314134067904832e-05
+179,categorical__Browser Name and Version_Chrome 72.0.3626.85,1.1903646671445385e-05
+180,categorical__Country_NP,1.1848411322993797e-05
+181,categorical__Browser Name and Version_Chrome 87.0.4257,1.1696437676019284e-05
+182,categorical__Browser Name and Version_Chrome 72.0.3626.57,1.1647838960488458e-05
+183,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1954,9.76392772965948e-06
+184,categorical__OS Name and Version_Android 6.0.1,9.669602469688353e-06
+185,categorical__Browser Name and Version_Chrome Mobile 50.0.2661,9.352236043021322e-06
+186,categorical__OS Name and Version_Chrome OS 13421.73.0,9.279690252018426e-06
+187,categorical__OS Name and Version_iOS 11.2.5,8.97040270831929e-06
+188,categorical__OS Name and Version_iOS 9.0.2,8.725013056193976e-06
+189,categorical__Country_NZ,8.426913863267216e-06
+190,categorical__Browser Name and Version_Chrome 72.0.3626.66,7.929550951874467e-06
+191,categorical__OS Name and Version_Mac OS X 10.14.0,7.893326829084908e-06
+192,categorical__Browser Name and Version_Android 2.0.0.2416,7.858762379222333e-06
+193,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2004,7.492144259757585e-06
+194,categorical__OS Name and Version_Android 9.0.1,6.943490145174572e-06
+195,categorical__Browser Name and Version_Chrome 86.0.4240.378.379,6.242513280883655e-06
+196,categorical__Browser Name and Version_Iron 66.0.3450.1156,6.111717120690153e-06
+197,categorical__Browser Name and Version_Opera Mini 20.0.2254,6.0795796656231185e-06
+198,categorical__OS Name and Version_Mac OS X 10.5.6,5.9776817926188435e-06
+199,categorical__OS Name and Version_iOS 12.5.3,5.89667958304913e-06
+200,categorical__Browser Name and Version_Mobile Safari 6.0.0.3605,5.856386902265988e-06
+201,categorical__Browser Name and Version_Opera Mobile 56.1.2780,5.6372013766171795e-06
+202,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1936,5.3030963886798084e-06
+203,categorical__Browser Name and Version_Chrome Mobile WebView 80.0.3987,5.289677095707021e-06
+204,categorical__Browser Name and Version_Chrome 72.0.3626.55,5.14543881078482e-06
+205,categorical__Browser Name and Version_Chrome 86.0.4240.378,4.751524349295176e-06
+206,categorical__Browser Name and Version_Chrome 72.0.3626.56,4.242408898306525e-06
+207,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2002,3.9751617616080606e-06
+208,categorical__Browser Name and Version_Chrome 72.0.3626.86,3.822425180252911e-06
+209,categorical__Browser Name and Version_Safari 11.1.1.1081,3.7514421743394816e-06
+210,categorical__Browser Name and Version_Chrome 71.0.3578.34,3.615641377559182e-06
+211,categorical__Browser Name and Version_Chrome Mobile 46.0.2490,3.5778669372057683e-06
+212,categorical__Browser Name and Version_Firefox 20.0.0.1607,3.5501009168585963e-06
+213,categorical__Browser Name and Version_Firefox 20.0.0.1670,3.465386134708625e-06
+214,categorical__Browser Name and Version_Android 2.3.3.2647,3.262946137327777e-06
+215,categorical__Browser Name and Version_Chrome Mobile WebView 88.0.4324,3.261176003035373e-06
+216,categorical__OS Name and Version_Mac OS X 11.2.2,2.9876727256157056e-06
+217,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1942,2.9853200793512816e-06
+218,categorical__Device Type_unknown,2.9059802833665094e-06
+219,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2917.2918,2.8390038199403783e-06
+220,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1939,2.812590437933376e-06
+221,categorical__OS Name and Version_iOS 9.3.4,2.7925971573424337e-06
+222,categorical__Browser Name and Version_MiuiBrowser 12.6.5,2.791710809095722e-06
+223,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1991,2.7669172765513673e-06
+224,categorical__Browser Name and Version_Chrome Mobile 84.0.4147,2.7176645843932182e-06
+225,categorical__OS Name and Version_Chrome OS 13597.84.0,2.7083872576719703e-06
+226,categorical__Browser Name and Version_Samsung Internet 11.2,2.656456384920903e-06
+227,categorical__Browser Name and Version_Android 2.2.2,2.571165449601544e-06
+228,categorical__Browser Name and Version_Chrome 86.0.4191,2.2738804780912408e-06
+229,categorical__Browser Name and Version_Chrome Mobile 49.0.2623,2.221586096225754e-06
+230,categorical__Country_GT,2.2146899346272976e-06
+231,categorical__OS Name and Version_KaiOS 2.5.4,2.2122727777758604e-06
+232,categorical__Country_EC,1.9833496526321236e-06
+233,categorical__Browser Name and Version_Chrome 72.0.3626.64,1.9321221366033673e-06
+234,categorical__OS Name and Version_iOS 10.2.1,1.9277106457458554e-06
+235,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1931,1.9174116197689513e-06
+236,categorical__OS Name and Version_Chromecast 1.36.159268,1.913736093206032e-06
+237,categorical__Browser Name and Version_Mobile Safari UI/WKWebView ,1.9094040985437745e-06
+238,categorical__Browser Name and Version_Chrome 37.0.2062.702,1.8458814761931772e-06
+239,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2180,1.8443849465326043e-06
+240,categorical__Browser Name and Version_Iron 66.0.3450.1093,1.831435236117659e-06
+241,categorical__Browser Name and Version_Chrome 72.0.3626.70,1.8312307242465472e-06
+242,categorical__OS Name and Version_Mac OS X 10.13.3,1.8056506439569237e-06
+243,categorical__Country_KZ,1.7243272434197237e-06
+244,categorical__OS Name and Version_Fedora 1.9.0,1.7198423288656696e-06
+245,categorical__Browser Name and Version_Android 2.0.0.2418,1.6742808908187909e-06
+246,categorical__Browser Name and Version_Firefox Mobile 48.0.0.3128.3131,1.6574098712625249e-06
+247,categorical__Browser Name and Version_Android 2.3.3.2637,1.614240090597494e-06
+248,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1946,1.5808923225662098e-06
+249,categorical__Country_TR,1.579846456484947e-06
+250,categorical__Browser Name and Version_Chrome Mobile WebView 69.0.3497,1.5686118696509561e-06
+251,categorical__Browser Name and Version_Snapchat 11.8.1,1.5214708529137828e-06
+252,categorical__Browser Name and Version_Android 2.0.0.2421,1.5085151579764876e-06
+253,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1949,1.4447298964674372e-06
+254,categorical__Country_BG,1.434685936332164e-06
+255,categorical__Browser Name and Version_Firefox 20.0.0.1763,1.3638086968010917e-06
+256,categorical__Browser Name and Version_Chrome Mobile WebView 60.0.3112,1.1938306126655402e-06
+257,categorical__Browser Name and Version_Firefox 20.0.0.1681,1.1510091284645185e-06
+258,categorical__Browser Name and Version_Chrome 78.0.3904,1.1473921488267322e-06
+259,categorical__Browser Name and Version_Iron 66.0.3450.1085,1.1280480300721649e-06
+260,categorical__Browser Name and Version_Firefox 20.0.0.1606,1.111660766497983e-06
+261,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1952,1.0563777944979525e-06
+262,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2038,1.027908751977376e-06
+263,categorical__Country_IE,9.569110263676522e-07
+264,categorical__Browser Name and Version_Android 2.0.0.2458,9.394378644293837e-07
+265,categorical__Browser Name and Version_Firefox Mobile 68.0,8.458994672328621e-07
+266,categorical__Browser Name and Version_Firefox 20.0.0.1727,7.856821702216175e-07
+267,categorical__Browser Name and Version_Chrome Mobile 78.0.3904,7.460525976550825e-07
+268,categorical__OS Name and Version_iOS 10.1.1,7.400217419467248e-07
+269,categorical__Browser Name and Version_Firefox 20.0.0.1605,7.003281502898071e-07
+270,categorical__Browser Name and Version_Iron 66.0.3450.1094,6.595595402182104e-07
+271,categorical__OS Name and Version_iOS 13.5.1,6.365630884398096e-07
+272,categorical__OS Name and Version_Mac OS X 10.9.4,5.9760248974634e-07
+273,categorical__OS Name and Version_iOS 11.0.1,5.61282705247127e-07
+274,categorical__Browser Name and Version_Chrome 37.0.2062.736,5.075437606771514e-07
+275,categorical__Browser Name and Version_Android 2.0.0.2419,4.6656236967914136e-07
+276,categorical__Browser Name and Version_Chrome Mobile WebView 87.0.4280,3.8280829046708305e-07
+277,categorical__Browser Name and Version_Chrome Mobile 86.0.4240,3.4176606836411204e-07
+278,categorical__OS Name and Version_Windows Phone 7.5,2.432709167860209e-07
+279,categorical__Browser Name and Version_Chrome 66.0.3359,2.1854208681389672e-07
+280,categorical__Country_PH,1.761524658784776e-07
+281,categorical__Browser Name and Version_Chrome 72.0.3626.72,1.3485376091965342e-07
+282,categorical__OS Name and Version_Android 6.0.2,1.27174330571641e-07
+283,categorical__OS Name and Version_iOS 12.3.2,1.2006919173625122e-07
+284,categorical__Browser Name and Version_AwarioSmartBot 1.0,9.24973765823956e-08
+285,categorical__Browser Name and Version_MiuiBrowser 12.5.10,8.330444136974392e-08
+286,categorical__OS Name and Version_Chrome OS 13099.30.0,6.607742281885196e-08
+287,categorical__Country_MY,5.7582987924400235e-08
+288,categorical__Browser Name and Version_IE Mobile 11.0,3.593060489291683e-08
+289,categorical__Browser Name and Version_Chrome 37.0.2062.707,2.787809480994708e-08
+290,categorical__Browser Name and Version_Iron 66.0.3450.1084,8.376593771238834e-15
+291,categorical__Browser Name and Version_Chrome 72.0.3626.75,3.758647614767837e-15
+292,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1963,1.4071602808158842e-15
+293,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1924,1.046200353009083e-15
+294,categorical__OS Name and Version_iOS 12.5,9.529445728304953e-16
+295,categorical__Browser Name and Version_Chrome Mobile WebView 50.0.2661,6.871683039303321e-16
+296,categorical__Browser Name and Version_MiuiBrowser 11.10.18,6.584223515645652e-16
+297,categorical__OS Name and Version_iOS 10.0.1,5.541560682386934e-16
+298,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1944,4.019707564849076e-16
+299,categorical__Browser Name and Version_Chrome Mobile WebView 79.0.3945,3.645440060078348e-16
+300,categorical__OS Name and Version_Chrome OS 13778.0.0,3.149333938656302e-16
+301,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1947,2.6937476417620415e-16
+302,categorical__Browser Name and Version_Safari 11.1.1.1086,2.1998253860768788e-16
+303,categorical__Country_KR,2.1828085008694649e-16
+304,categorical__OS Name and Version_Android 4.2.3,1.6635752450623138e-16
+305,categorical__Browser Name and Version_Firefox 20.0.0.1782,1.613907809079943e-16
+306,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1960,1.4610048034419368e-16
+307,categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2901,9.4964475964629e-17
+308,categorical__OS Name and Version_Windows XP,9.032153561193782e-17
+309,categorical__OS Name and Version_iOS 10.1,7.18022715551167e-17
+310,categorical__Browser Name and Version_Chrome Mobile WebView 44.0.2403,5.415910587096942e-17
+311,categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2903,5.065985752223554e-17
+312,categorical__Browser Name and Version_Firefox 20.0.0.1823,3.5307802591336635e-17
+313,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2208,3.4623759877144673e-17
+314,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1948,1.7608931812432347e-17
+315,categorical__OS Name and Version_Mac OS X 10.6.8,1.0221123504985852e-17
+316,categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2905,8.392809007070841e-18
+317,categorical__Browser Name and Version_Firefox 20.0.0.1646,6.420282272045095e-18
+318,categorical__Browser Name and Version_Android 2.3.3.2668,4.328669005805616e-18
+319,categorical__Browser Name and Version_Chrome Mobile 51.0.2704,3.0882094550493423e-18
+320,categorical__Browser Name and Version_Android 2.0.0.2417,1.0055466268953332e-18
+321,categorical__OS Name and Version_iOS 14.0.1,8.607724289489663e-19
+322,categorical__Browser Name and Version_Android 2.0.0.2423,4.145789189294509e-19
+323,categorical__Browser Name and Version_Firefox Mobile 84.0,3.2567942720740653e-19
+324,categorical__OS Name and Version_Android 7.1.2,2.7957210362673665e-19
+325,categorical__OS Name and Version_iOS 8.1.1,0.0
+326,categorical__Browser Name and Version_Chrome Mobile iOS 50.0.2661,0.0
+327,categorical__Browser Name and Version_Chrome Mobile iOS 71.0.3578,0.0
+328,categorical__Browser Name and Version_Edge Mobile 46.1.2,0.0
+329,categorical__OS Name and Version_iOS 6.1.3,0.0
+330,categorical__OS Name and Version_iOS 8.0,0.0
+331,categorical__Browser Name and Version_Chrome Mobile 88.0.4324,0.0
+332,categorical__Browser Name and Version_Iron 66.0.3450.1091,0.0
+333,categorical__Browser Name and Version_IE Mobile 11.0.0.3232,0.0
+334,categorical__Browser Name and Version_Firefox Mobile 48.0.0.3128.3143,0.0
+335,categorical__Browser Name and Version_Firefox 20.0.0.1722,0.0
+336,categorical__Browser Name and Version_Firefox 20.0.0.1689,0.0
+337,categorical__Browser Name and Version_Firefox 20.0.0.1797,0.0
+338,categorical__Browser Name and Version_Firefox 20.0.0.1754,0.0
+339,categorical__Browser Name and Version_Chrome Mobile 53.0.2785,0.0
+340,categorical__Browser Name and Version_Chrome Mobile 71.0.3578.2896.2897,0.0
+341,categorical__OS Name and Version_Android 4.4.3,0.0
+342,categorical__OS Name and Version_Android 2.2.1,0.0
+343,categorical__Browser Name and Version_Chrome Mobile 80.0.3987.3058.3070,0.0
+344,categorical__Browser Name and Version_Safari 11.1.1.1088,0.0
+345,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1940,0.0
+346,categorical__Browser Name and Version_Snapchat 10.76.5,0.0
+347,categorical__Browser Name and Version_Samsung Internet 6.4,0.0
+348,categorical__Browser Name and Version_Opera Mobile 52.1.2254.2274,0.0
+349,categorical__Browser Name and Version_Iron 66.0.3450.1087,0.0
+350,categorical__Browser Name and Version_Iron 66.0.3450.1089,0.0
+351,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1970,0.0
+352,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1977,0.0
+353,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.1985,0.0
+354,categorical__Browser Name and Version_Chrome Mobile 81.0.4044.2000,0.0
+355,categorical__Browser Name and Version_Iron 66.0.3450.1098,0.0
+356,categorical__Browser Name and Version_Android 2.2.2.2633,0.0
+357,categorical__Browser Name and Version_Chrome 71.0.3578.36,0.0
+358,categorical__Browser Name and Version_Android 2.0.0.2422,0.0
+359,categorical__Browser Name and Version_Chrome 72.0.3626.58,0.0
+360,categorical__Browser Name and Version_Chrome 72.0.3626.121,0.0
+361,categorical__OS Name and Version_BlackBerry OS 7.0.0,0.0
+362,categorical__OS Name and Version_Android 8.1,0.0
+363,categorical__Browser Name and Version_Android 2.0,0.0
+364,categorical__OS Name and Version_iOS 11.2.2,0.0
+365,categorical__OS Name and Version_Other ,0.0
+366,categorical__Browser Name and Version_Android 2.0.0.2420,0.0
+367,categorical__OS Name and Version_iOS 12.4.7,0.0
+368,categorical__OS Name and Version_iOS 12.4.2,0.0
+369,categorical__OS Name and Version_iOS 13.1.1,0.0
+370,categorical__OS Name and Version_iOS 2.10.0,0.0

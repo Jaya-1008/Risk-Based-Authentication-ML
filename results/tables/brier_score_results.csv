@@ -1,0 +1,21 @@
+Sampling Method,Model,Brier Score,Status
+user_level,gradient_boosting,0.001376280355839796,Calculated
+stratified_random,gradient_boosting,0.00141873693071657,Calculated
+stratified_random,decision_tree,0.0029806106819872855,Calculated
+user_level,decision_tree,0.0032285816273598584,Calculated
+current_user_history,gradient_boosting,0.005749690877626183,Calculated
+user_level,random_forest,0.008644550841020447,Calculated
+current_user_history,random_forest,0.010281387470546377,Calculated
+stratified_random,logistic_regression,0.012915107724762568,Calculated
+user_level,logistic_regression,0.013481604742834156,Calculated
+stratified_random,random_forest,0.020409639453564516,Calculated
+current_user_history,decision_tree,0.022967276782380752,Calculated
+random_undersampling,gradient_boosting,0.044671394395724116,Calculated
+current_user_history,logistic_regression,0.04897859013098679,Calculated
+random_undersampling,random_forest,0.05468842981909662,Calculated
+random_undersampling,decision_tree,0.08153176263172247,Calculated
+random_undersampling,logistic_regression,0.08815927207800257,Calculated
+current_user_history,linear_svm,,Skipped: no predict_proba
+random_undersampling,linear_svm,,Skipped: no predict_proba
+stratified_random,linear_svm,,Skipped: no predict_proba
+user_level,linear_svm,,Skipped: no predict_proba
